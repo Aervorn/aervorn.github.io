@@ -12,22 +12,24 @@ import homebrew from '../assets/apps/octopus-homebrew.jpg';
 import homebrewFr from '../assets/apps/octopus-homebrew-fr.jpg';
 import ssh from '../assets/apps/octopus-ssh.jpg';
 import sshFr from '../assets/apps/octopus-ssh-fr.jpg';
+import notifications from '../assets/apps/octopus-notifications.jpg';
+import notificationsFr from '../assets/apps/octopus-notifications-fr.jpg';
 
 
 export const octopus: App = {
   slug: 'octopus',
   name: 'Octopus',
   platform: 'mac',
-  version: '0.3.1',
-  released: '2026-11-20T21:26+01:00',
+  version: '1.1.2',
+  released: '2026-11-28T21:07+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Cleanup, apps, security and system tools for your Mac.',
     fr: 'Nettoyage, apps, sécurité et outils système pour votre Mac.',
   },
   description: {
-    en: 'A native interface for Mole, the command-line cleanup tool, with every command and option one click away, plus its own tools: security checks, SSH keys, network ports, startup items, Homebrew and hidden settings.',
-    fr: 'Une interface native pour Mole, l’outil de nettoyage en ligne de commande, avec toutes ses commandes et options à portée de clic, et ses propres outils : vérifications de sécurité, clés SSH, ports réseau, éléments de démarrage, Homebrew et réglages cachés.',
+    en: 'An interface for Mole, the command-line cleanup tool, with every command and option one click away, plus its own tools: security checks, SSH keys, network, startup items, Homebrew and hidden settings. From the menu bar, it can also watch your Mac in the background and notify you when something needs doing.',
+    fr: 'Une interface pour Mole, l’outil de nettoyage en ligne de commande, avec toutes ses commandes et options à portée de clic, et ses propres outils : vérifications de sécurité, clés SSH, réseau, éléments de démarrage, Homebrew et réglages cachés. Depuis la barre des menus, il peut aussi surveiller votre Mac en arrière-plan et vous prévenir quand il y a quelque chose à faire.',
   },
   icon,
   screenshot: { en: home, fr: homeFr },
@@ -41,12 +43,13 @@ export const octopus: App = {
     { label: { en: 'Security checks', fr: 'Vérifications de sécurité' }, color: '#22c55e' },
     { label: { en: 'App management', fr: 'Gestion des apps' }, color: '#f59e0b' },
     { label: { en: 'System tools', fr: 'Outils système' }, color: '#a78bfa' },
+    { label: { en: 'Menu bar & notifications', fr: 'Barre des menus et notifications' }, color: '#ec4899' },
   ],
   requirements: { en: 'macOS 14+ · Mole for cleanup', fr: 'macOS 14+ · Mole pour le nettoyage' },
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Octopus',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '1.1.2' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'Mole' },
@@ -57,8 +60,8 @@ export const octopus: App = {
     fr: 'Octopus pilote Mole, qu’il peut installer pour vous ; il n’est pas affilié à Mole ni à son auteur.',
   },
   privacy: {
-    en: 'Octopus collects nothing and sends nothing about you. It only checks the latest Mole version and its own updates on GitHub, and your public IP address when you open the Network view.',
-    fr: 'Octopus ne collecte rien et n’envoie rien vous concernant. Il vérifie seulement la dernière version de Mole et ses propres mises à jour sur GitHub, et votre adresse IP publique quand vous ouvrez la vue Réseau.',
+    en: 'Octopus collects nothing and sends nothing about you. It only checks the latest Mole version and its own updates on GitHub, and, when you ask for them, your public IP address, a speed test (Apple’s servers) and the public list of network device makers. Background monitoring, if you turn it on, runs the same checks as Homebrew and softwareupdate would from the Terminal.',
+    fr: 'Octopus ne collecte rien et n’envoie rien vous concernant. Il vérifie seulement la dernière version de Mole et ses propres mises à jour sur GitHub et, quand vous les demandez, votre adresse IP publique, un test de débit (serveurs d’Apple) et la liste publique des fabricants d’appareils réseau. La surveillance en arrière-plan, si vous l’activez, fait les mêmes vérifications que Homebrew et softwareupdate depuis le Terminal.',
   },
   sections: [
     {
@@ -77,12 +80,12 @@ export const octopus: App = {
         en: [
           'Mole updates in one click, with Homebrew or mo update depending on how it was installed.',
           'If Mole is missing, Octopus offers to install it.',
-          'Light, dark or automatic mode, with color-coded sections.',
+          'Light, Black and Abyssal themes, or the macOS appearance, with color-coded sections.',
         ],
         fr: [
           'Mise à jour de Mole en un clic, avec Homebrew ou mo update selon la façon dont il a été installé.',
           'Si Mole est absent, Octopus propose de l’installer.',
-          'Mode clair, sombre ou automatique, avec des sections colorées.',
+          'Thèmes Clair, Noir et Abyssal, ou l’apparence de macOS, avec des sections colorées.',
         ],
       },
     },
@@ -125,13 +128,13 @@ export const octopus: App = {
       },
       points: {
         en: [
-          'Startup items with their signature: enable, disable or reveal them, several at a time.',
-          'Homebrew: one-click upgrades, formulae and casks, services, cleanup and autoremove; apps that update themselves are flagged and left out of “Update all”.',
+          'Startup items with their signature: enable, disable or reveal them, several at a time; apps that open at login are listed too, with leftovers of deleted apps flagged.',
+          'Homebrew: one-click upgrades, a detailed sheet for each package, formulae and casks, services, cleanup and autoremove; apps that update themselves are flagged and left out of “Update all”.',
           'A Consistency tab finds apps updated outside Homebrew, apps installed by hand that a cask could manage, and duplicate apps.',
         ],
         fr: [
-          'Éléments de démarrage avec leur signature : activez, désactivez ou affichez-les, plusieurs à la fois.',
-          'Homebrew : mises à jour en un clic, formules et casks, services, nettoyage et autoremove ; les apps qui se mettent à jour seules sont signalées et laissées de côté par « Tout mettre à jour ».',
+          'Éléments de démarrage avec leur signature : activez, désactivez ou affichez-les, plusieurs à la fois ; les apps ouvertes à l’ouverture de session sont aussi listées, avec les restes d’apps supprimées signalés.',
+          'Homebrew : mises à jour en un clic, fiche détaillée de chaque paquet, formules et casks, services, nettoyage et autoremove ; les apps qui se mettent à jour seules sont signalées et laissées de côté par « Tout mettre à jour ».',
           'Un onglet Cohérence repère les apps mises à jour sans Homebrew, les apps installées à la main qu’un cask pourrait gérer, et les apps en double.',
         ],
       },
@@ -150,12 +153,12 @@ export const octopus: App = {
       },
       points: {
         en: [
-          'The biggest folders and files of your Mac or of a folder, sortable, with reveal in Finder.',
+          'Disk explorer: a fast native scan of your Mac or of a folder, as rings or rectangles, with the biggest files, old large files and development artifacts.',
           'Optimize: refreshes system caches and services, and runs risk-free maintenance tasks.',
           'History of Mole’s recent operations and deletions.',
         ],
         fr: [
-          'Les plus gros dossiers et fichiers du Mac ou d’un dossier, triables, avec affichage dans le Finder.',
+          'Explorateur de disque : une analyse native et rapide du Mac ou d’un dossier, en anneaux ou en rectangles, avec les plus gros fichiers, les fichiers anciens et volumineux, et les artefacts de développement.',
           'Optimiser : rafraîchit les caches et services système, et lance les tâches d’entretien sans risque.',
           'Historique des opérations et suppressions récentes de Mole.',
         ],
@@ -193,13 +196,48 @@ export const octopus: App = {
       points: {
         en: [
           'Network ports: which process listens on which port, root processes included, with Touch ID.',
-          'Network: addresses, DNS, public IP, diagnostics and the hosts file editor.',
+          'Network: Wi-Fi signal and channel, live throughput, speed test, devices on your local network with their names and makers, diagnostics and the hosts file editor.',
           'Hidden settings for Finder, screenshots and the Dock, without defaults write.',
         ],
         fr: [
           'Ports réseau : quel processus écoute sur quel port, processus root compris, avec Touch ID.',
-          'Réseau : adresses, DNS, IP publique, diagnostic et éditeur du fichier hosts.',
+          'Réseau : signal et canal Wi-Fi, débit en direct, test de débit, appareils du réseau local avec leurs noms et fabricants, diagnostic et éditeur du fichier hosts.',
           'Réglages cachés du Finder, des captures d’écran et du Dock, sans defaults write.',
+        ],
+      },
+    },
+    {
+      id: 'menubar',
+      title: { en: 'Menu bar', fr: 'Barre des menus' },
+      heading: { en: 'Watches your Mac in the background', fr: 'Surveille votre Mac en arrière-plan' },
+      glyph: 'eye',
+      color: '#ec4899',
+      screenshot: { en: notifications, fr: notificationsFr },
+      screenshotAlt: { en: 'Menu bar and monitoring settings in Octopus', fr: 'Réglages de la barre des menus et de la surveillance dans Octopus' },
+      summary: {
+        en: 'Octopus can stay in the menu bar, without a Dock icon, and check what you choose at your own pace: Homebrew updates, a new Mole version, low disk space, security checks, suggested cleanup, new startup items and macOS updates.',
+        fr: 'Octopus peut rester dans la barre des menus, sans icône dans le Dock, et vérifier ce que vous choisissez à votre rythme : mises à jour Homebrew, nouvelle version de Mole, espace disque faible, vérifications de sécurité, nettoyage conseillé, nouveaux éléments de démarrage et mises à jour de macOS.',
+      },
+      points: {
+        en: [
+          'A notification only when something is new; clicking it opens the right tool.',
+          'Each check has its own frequency, and the disk and cleanup thresholds are adjustable.',
+          'Opens at login straight into the menu bar, with a do-not-disturb period at night.',
+        ],
+        fr: [
+          'Une notification seulement quand il y a du nouveau ; un clic dessus ouvre le bon outil.',
+          'Chaque vérification a sa fréquence, et les seuils du disque et du nettoyage sont réglables.',
+          'Ouverture à la connexion directement dans la barre des menus, avec une plage « ne pas déranger » la nuit.',
+        ],
+      },
+      limits: {
+        en: [
+          'Everything is off by default. Without the menu bar option, checks only run while Octopus is open.',
+          'An app that automatically quits apps with no open window will also quit Octopus when you close its window: add Octopus to its exceptions.',
+        ],
+        fr: [
+          'Tout est désactivé par défaut. Sans l’option de la barre des menus, les vérifications ne tournent que tant qu’Octopus est ouvert.',
+          'Une app qui quitte automatiquement les apps sans fenêtre ouverte fermera aussi Octopus quand vous fermez sa fenêtre : ajoutez Octopus à ses exceptions.',
         ],
       },
     },
