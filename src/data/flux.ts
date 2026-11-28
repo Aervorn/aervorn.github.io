@@ -12,6 +12,10 @@ import filters from '../assets/apps/flux-filters.jpg';
 import filtersFr from '../assets/apps/flux-filters-fr.jpg';
 import sync from '../assets/apps/flux-sync.jpg';
 import syncFr from '../assets/apps/flux-sync-fr.jpg';
+import briefing from '../assets/apps/flux-briefing.jpg';
+import briefingFr from '../assets/apps/flux-briefing-fr.jpg';
+import summary from '../assets/apps/flux-summary.jpg';
+import summaryFr from '../assets/apps/flux-summary-fr.jpg';
 import stats from '../assets/apps/flux-stats.jpg';
 import statsFr from '../assets/apps/flux-stats-fr.jpg';
 
@@ -30,8 +34,8 @@ export const flux: App = {
   icon,
   screenshot: { en: home, fr: homeFr },
   screenshotAlt: {
-    en: 'Flux main window with a thumbnail grid and an open article',
-    fr: 'Fenêtre principale de Flux avec une grille de vignettes et un article ouvert',
+    en: 'Flux main window with a thumbnail grid',
+    fr: 'Fenêtre principale de Flux avec une grille de vignettes',
   },
   accent: ['#ff6a3d', '#ffb054'],
   features: [
@@ -97,6 +101,8 @@ export const flux: App = {
       heading: { en: 'A briefing, and notifications', fr: 'Un point du jour, et des notifications' },
       glyph: 'home',
       color: '#f97316',
+      screenshot: { en: briefing, fr: briefingFr },
+      screenshotAlt: { en: 'Flux home with today’s briefing', fr: 'Accueil de Flux avec le point du jour' },
       summary: {
         en: 'Flux opens on a briefing: today’s figures, the stories covered by several of your sources, your smart folders and the unread articles of the last 24 hours.',
         fr: 'Flux s’ouvre sur un point du jour : les chiffres du jour, les sujets repris par plusieurs de vos sources, vos dossiers intelligents et les non-lus des dernières 24 heures.',
@@ -124,6 +130,8 @@ export const flux: App = {
       heading: { en: 'Summaries with Apple Intelligence', fr: 'Résumés par Apple Intelligence' },
       glyph: 'sparkle',
       color: '#8b5cf6',
+      screenshot: { en: summary, fr: summaryFr },
+      screenshotAlt: { en: 'An article with its summary by Apple Intelligence', fr: 'Un article avec son résumé par Apple Intelligence' },
       summary: {
         en: 'One button sums an article up in a few bullet points, with Apple’s model computed on your Mac: nothing leaves it.',
         fr: 'Un bouton résume un article en quelques points, avec le modèle d’Apple calculé sur votre Mac : rien n’en sort.',
