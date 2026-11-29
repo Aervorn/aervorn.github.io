@@ -20,8 +20,8 @@ export const octopus: App = {
   slug: 'octopus',
   name: 'Octopus',
   platform: 'mac',
-  version: '1.1.2',
-  released: '2026-11-28T21:07+01:00',
+  version: '1.2.0',
+  released: '2026-11-29T16:14+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Cleanup, apps, security and system tools for your Mac.',
@@ -49,7 +49,7 @@ export const octopus: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Octopus',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '1.1.2' },
+    { label: { en: 'Version', fr: 'Version' }, value: '1.2.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'Mole' },
@@ -60,8 +60,8 @@ export const octopus: App = {
     fr: 'Octopus pilote Mole, qu’il peut installer pour vous ; il n’est pas affilié à Mole ni à son auteur.',
   },
   privacy: {
-    en: 'Octopus collects nothing and sends nothing about you. It only checks the latest Mole version and its own updates on GitHub, and, when you ask for them, your public IP address, a speed test (Apple’s servers) and the public list of network device makers. Background monitoring, if you turn it on, runs the same checks as Homebrew and softwareupdate would from the Terminal.',
-    fr: 'Octopus ne collecte rien et n’envoie rien vous concernant. Il vérifie seulement la dernière version de Mole et ses propres mises à jour sur GitHub et, quand vous les demandez, votre adresse IP publique, un test de débit (serveurs d’Apple) et la liste publique des fabricants d’appareils réseau. La surveillance en arrière-plan, si vous l’activez, fait les mêmes vérifications que Homebrew et softwareupdate depuis le Terminal.',
+    en: 'Octopus collects nothing and sends nothing about you. It only checks the latest Mole version and its own updates on GitHub, and, when you ask for them, your public IP address, a speed test (Apple’s servers) and the public list of network device makers. Background monitoring, if you turn it on, runs the same checks as Homebrew and softwareupdate would from the Terminal. The VirusTotal tool only sends the fingerprint of the files you check, unless you choose to upload one.',
+    fr: 'Octopus ne collecte rien et n’envoie rien vous concernant. Il vérifie seulement la dernière version de Mole et ses propres mises à jour sur GitHub et, quand vous les demandez, votre adresse IP publique, un test de débit (serveurs d’Apple) et la liste publique des fabricants d’appareils réseau. La surveillance en arrière-plan, si vous l’activez, fait les mêmes vérifications que Homebrew et softwareupdate depuis le Terminal. L’outil VirusTotal n’envoie que l’empreinte des fichiers que vous vérifiez, sauf si vous choisissez d’en envoyer un.',
   },
   sections: [
     {
@@ -103,14 +103,14 @@ export const octopus: App = {
       },
       points: {
         en: [
-          'Preview first: --dry-run is checked by default on every command that deletes.',
-          'The generated command line is always shown before launch.',
-          'Includes the Mole commands missing from the mo menu.',
+          'Preview first: --dry-run is checked by default on every command that deletes, and can be turned off tool by tool in Settings.',
+          'Project artifacts: pick the root folders of your projects, and Mole finds the node_modules, target and dist folders to delete.',
+          'Every Mole command, even those missing from the mo menu, with the generated command line shown before launch.',
         ],
         fr: [
-          'Aperçu d’abord : --dry-run est coché par défaut sur toutes les commandes qui suppriment.',
-          'La ligne de commande générée est toujours affichée avant le lancement.',
-          'Y compris les commandes de Mole absentes du menu de mo.',
+          'Aperçu d’abord : --dry-run est coché par défaut sur toutes les commandes qui suppriment, et peut être décoché outil par outil dans les Réglages.',
+          'Artefacts de projets : choisissez les dossiers racines de vos projets, et Mole y trouve les dossiers node_modules, target et dist à supprimer.',
+          'Toutes les commandes de Mole, même celles absentes du menu de mo, avec la ligne de commande générée affichée avant le lancement.',
         ],
       },
     },
@@ -177,8 +177,16 @@ export const octopus: App = {
         fr: 'Des vérifications dans l’esprit de SilentKnight : SIP, volume système signé, démarrage sécurisé, Gatekeeper, FileVault, coupe-feu, XProtect et ses derniers scans, firmware et mises à jour en attente.',
       },
       points: {
-        en: ['App inspector: who signed an app, whether it’s from the App Store or notarized, whether it’s sandboxed, its quarantine and entitlements, and quarantine removal.'],
-        fr: ['Inspecteur d’app : qui l’a signée, si elle vient de l’App Store ou est notarisée, si elle est dans un bac à sable, sa quarantaine et ses droits, et retrait de la quarantaine.'],
+        en: [
+          'App inspector: who signed an app, whether it’s from the App Store or notarized, whether it’s sandboxed, its quarantine and entitlements, and quarantine removal.',
+          'VirusTotal: drop files or apps to have them checked by over 70 antivirus engines. Only their fingerprint is sent, unless you choose to upload an unknown file.',
+          'Live upload and analysis progress, a detailed report for each engine, and your VirusTotal quotas at a glance, with the API key kept in the Keychain.',
+        ],
+        fr: [
+          'Inspecteur d’app : qui l’a signée, si elle vient de l’App Store ou est notarisée, si elle est dans un bac à sable, sa quarantaine et ses droits, et retrait de la quarantaine.',
+          'VirusTotal : déposez des fichiers ou des apps pour les faire vérifier par plus de 70 antivirus. Seule leur empreinte est envoyée, sauf si vous choisissez d’envoyer un fichier inconnu.',
+          'Progression de l’envoi et de l’analyse en direct, rapport détaillé par antivirus et quotas VirusTotal d’un coup d’œil, avec la clé API gardée dans le Trousseau.',
+        ],
       },
     },
     {
