@@ -47,7 +47,7 @@ Trilium Notes supporte la customisation a 3 niveaux :
 ![Thème inspiré de GitHub Dark Colorblind](../images/trilium_theme_gh_dark_colorblind.png)
 *Thème inspiré de GitHub Dark Colorblind pour Trilium Notes.*
 
-![Thème inspiré de GitHub Dark High Contrast](../images/trilium_theme_gh_dark_high-contrast_.png)
+![Thème inspiré de GitHub Dark High Contrast](../images/trilium_theme_gh_dark_high-contrast.png)
 *Thème inspiré de GitHub Dark High Contrast pour Trilium Notes.*
 
 ### Customisation avancée
