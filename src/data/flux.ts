@@ -23,8 +23,8 @@ export const flux: App = {
   slug: 'flux',
   name: 'Flux',
   platform: 'mac',
-  version: '0.10.0',
-  released: '2026-12-02T11:56+01:00',
+  version: '0.10.1',
+  released: '2026-12-02T13:06+01:00',
   selfUpdating: false,
   tagline: { en: 'A simple, good-looking RSS reader.', fr: 'Un lecteur RSS simple et joli.' },
   description: {
