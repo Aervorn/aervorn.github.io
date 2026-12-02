@@ -23,8 +23,8 @@ export const flux: App = {
   slug: 'flux',
   name: 'Flux',
   platform: 'mac',
-  version: '0.9.1',
-  released: '2026-11-28T15:59+01:00',
+  version: '0.10.0',
+  released: '2026-12-02T11:56+01:00',
   selfUpdating: false,
   tagline: { en: 'A simple, good-looking RSS reader.', fr: 'Un lecteur RSS simple et joli.' },
   description: {
@@ -53,7 +53,7 @@ export const flux: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Flux',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.9.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.10.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'RSS · Atom · JSON' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -112,11 +112,13 @@ export const flux: App = {
           'Notifications of new articles, from all feeds or only the folders, feeds, smart folders and keywords you choose.',
           'Refreshing happens in the background; an option keeps Flux in the menu bar when its window is closed.',
           'Clicking a notification opens the article.',
+          'Click the menu bar icon to see the latest articles and open one; double-click it to open Flux.',
         ],
         fr: [
           'Des notifications des nouveaux articles, de tous les flux ou seulement des dossiers, flux, dossiers intelligents et mots-clés choisis.',
           'L’actualisation se fait en arrière-plan ; une option garde Flux dans la barre des menus quand sa fenêtre est fermée.',
           'Un clic sur une notification ouvre l’article.',
+          'Un clic sur l’icône de la barre des menus affiche les derniers articles et en ouvre un ; un double-clic ouvre Flux.',
         ],
       },
       limits: {
