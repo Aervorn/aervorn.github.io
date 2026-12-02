@@ -14,7 +14,7 @@ const switchTo = alternates[other] ?? localePath(other, '/');
 const links = [
   { label: '/apps', href: localePath(lang, '/apps') },
   { label: lang === 'fr' ? '/liens' : '/links', href: lang === 'fr' ? '/fr/liens' : '/links' },
-  { label: '/blog', href: localePath(lang, '/blog') },
+  { label: '/articles', href: localePath(lang, '/blog') },
 ];
 const here = Astro.url.pathname.replace(/\/$/, '');
 const isCurrent = (href: string) => here === href || here.startsWith(`${href}/`);

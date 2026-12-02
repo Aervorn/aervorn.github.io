@@ -1,5 +1,7 @@
 // @ts-check
 import { defineConfig, fontProviders } from 'astro/config';
+import { satteri } from '@astrojs/markdown-satteri';
+import { admonitions } from './src/plugins/admonitions.mjs';
 
 export default defineConfig({
   site: 'https://www.homelab-901.fr',
@@ -47,6 +49,10 @@ export default defineConfig({
 
   // Code blocks in blog posts
   markdown: {
+    processor: satteri({
+      mdastPlugins: [admonitions],
+      shikiConfig: { theme: 'rose-pine-moon' },
+    }),
     shikiConfig: { theme: 'rose-pine-moon' },
   },
 });

@@ -31,3 +31,15 @@
 .prose td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; }
 .prose th { color: var(--fg); font-weight: 600; }
 @media (max-width: 600px) { .prose { font-size: 18.5px; } }
+
+/* Encadrés (admonitions) : > [!NOTE], [!TIP], [!IMPORTANT], [!WARNING], [!CAUTION] */
+.prose .admonition { --a: #60a5fa; margin-inline: 0; padding: 14px 18px 14px 20px; border: 1px solid color-mix(in srgb, var(--a) 35%, var(--line)); border-left: 3px solid var(--a); border-radius: 12px; background: color-mix(in srgb, var(--a) 9%, transparent); font-style: normal; color: var(--fg); }
+.prose .admonition > * + * { margin-top: 0.6em; }
+.prose .admonition-title { margin: 0; font-family: var(--display); font-weight: 700; font-size: 0.82em; letter-spacing: 0.06em; text-transform: uppercase; color: var(--a); }
+.prose .admonition-tip { --a: #34d399; }
+.prose .admonition-important { --a: #a78bfa; }
+.prose .admonition-warning { --a: #fbbf24; }
+.prose .admonition-caution { --a: #f87171; }
+
+/* Image suivie d'une légende : ![texte](./image.jpg) puis une ligne en italique */
+.prose p:has(> img:only-child) + p > em:only-child { display: block; text-align: center; font-size: 0.85em; color: var(--muted); }
