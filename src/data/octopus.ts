@@ -20,8 +20,8 @@ export const octopus: App = {
   slug: 'octopus',
   name: 'Octopus',
   platform: 'mac',
-  version: '1.2.0',
-  released: '2026-11-29T16:14+01:00',
+  version: '1.3.0',
+  released: '2026-11-30T14:25+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Cleanup, apps, security and system tools for your Mac.',
@@ -34,8 +34,8 @@ export const octopus: App = {
   icon,
   screenshot: { en: home, fr: homeFr },
   screenshotAlt: {
-    en: 'Octopus home with Mac health, security status, Mole version and every tool',
-    fr: 'Accueil d’Octopus avec la santé du Mac, la sécurité, la version de Mole et tous les outils',
+    en: 'Octopus home with Mac health, security status, recent commands and a card for each section',
+    fr: 'Accueil d’Octopus avec la santé du Mac, la sécurité, les dernières commandes et une carte par section',
   },
   accent: ['#3fbed6', '#2563eb'],
   features: [
@@ -49,7 +49,7 @@ export const octopus: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Octopus',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '1.2.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '1.3.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'Mole' },
@@ -73,18 +73,18 @@ export const octopus: App = {
       screenshot: { en: home, fr: homeFr },
       screenshotAlt: { en: 'Octopus home', fr: 'Accueil d’Octopus' },
       summary: {
-        en: 'Health, disk and memory gauges, the result of the security checks, the installed Mole version and Full Disk Access status, with a tile for every tool.',
-        fr: 'Jauges de santé, de disque et de mémoire, résultat des vérifications de sécurité, version de Mole installée et état de l’accès complet au disque, avec une tuile pour chaque outil.',
+        en: 'Health, disk and memory gauges, the result of the security checks, the things to do and your latest commands, with a card for each section in its color.',
+        fr: 'Jauges de santé, de disque et de mémoire, résultat des vérifications de sécurité, choses à faire et dernières commandes, avec une carte par section, à sa couleur.',
       },
       points: {
         en: [
-          'Mole updates in one click, with Homebrew or mo update depending on how it was installed.',
-          'If Mole is missing, Octopus offers to install it.',
+          'Section pages, from the sidebar or with ⌘1 to ⌘6: every tool with its description, live status and a quick action, and an orange dot when one needs you.',
+          'Mole updates in one click, with Homebrew or mo update depending on how it was installed; if Mole is missing, Octopus offers to install it.',
           'Light, Black and Abyssal themes, or the macOS appearance, with color-coded sections.',
         ],
         fr: [
-          'Mise à jour de Mole en un clic, avec Homebrew ou mo update selon la façon dont il a été installé.',
-          'Si Mole est absent, Octopus propose de l’installer.',
+          'Des pages de section, depuis la barre latérale ou avec ⌘1 à ⌘6 : chaque outil avec sa description, son état en direct et une action rapide, et un point orange quand l’un d’eux a besoin de vous.',
+          'Mise à jour de Mole en un clic, avec Homebrew ou mo update selon la façon dont il a été installé ; si Mole est absent, Octopus propose de l’installer.',
           'Thèmes Clair, Noir et Abyssal, ou l’apparence de macOS, avec des sections colorées.',
         ],
       },
