@@ -1,7 +1,7 @@
 ---
 title: Confidentialité
 description: Ce que ce site et les applis Aervorn collectent à votre sujet. En bref, rien.
-updated: 2026-11-13
+updated: 2026-12-02
 ---
 
 En bref : **ni ce site ni mes applis ne collectent quoi que ce soit à votre sujet.** Pas de compte, pas de statistiques, pas de publicité, pas de cookies de suivi.
@@ -56,7 +56,7 @@ Il contacte les hébergeurs Git des dépôts surveillés pour détecter les chan
 
 ## Téléchargements et mises à jour
 
-Les applis se téléchargent depuis GitHub. GitHub peut enregistrer le téléchargement comme toute autre requête. Flux, Vestora, Octopus, LabPanel et Nuvora consultent leur dépôt GitHub une fois par jour pour savoir si une nouvelle version existe ; c'est désactivable dans leurs réglages.
+Les applis se téléchargent depuis GitHub. GitHub peut enregistrer le téléchargement comme toute autre requête. Flux, Vestora, Octopus et LabPanel consultent leur dépôt GitHub une fois par jour pour savoir si une nouvelle version existe, et Nuvora à chaque lancement ; c'est désactivable dans leurs réglages.
 
 ## Contact
 

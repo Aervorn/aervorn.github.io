@@ -8,21 +8,23 @@ import links from '../assets/apps/nuvora-links.jpg';
 import linksFr from '../assets/apps/nuvora-links-fr.jpg';
 import library from '../assets/apps/nuvora-library.jpg';
 import libraryFr from '../assets/apps/nuvora-library-fr.jpg';
+import tags from '../assets/apps/nuvora-tags.jpg';
+import tagsFr from '../assets/apps/nuvora-tags-fr.jpg';
 
 export const nuvora: App = {
   slug: 'nuvora',
   name: 'Nuvora',
   platform: 'mac',
-  version: '0.1.0',
-  released: '2026-11-13T08:59+01:00',
+  version: '0.2.0',
+  released: '2026-12-02T09:57+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Infinite canvases for your ideas, 100% local.',
     fr: 'Des canvas infinis pour vos idées, 100 % en local.',
   },
   description: {
-    en: 'Lay out notes, voice notes, images, videos, documents and web links on infinite canvases, connect them with arrows and group them in containers. No account, no cloud, no telemetry: everything stays on your Mac.',
-    fr: 'Posez notes, notes vocales, images, vidéos, documents et liens web sur des canvas infinis, reliez-les par des flèches et rangez-les dans des conteneurs. Pas de compte, pas de cloud, pas de télémétrie : tout reste sur votre Mac.',
+    en: 'Lay out notes, voice notes, images, videos, documents and web links on infinite canvases, connect them with arrows, group them in containers and sort them with tags. No account, no cloud, no telemetry: everything stays on your Mac.',
+    fr: 'Posez notes, notes vocales, images, vidéos, documents et liens web sur des canvas infinis, reliez-les par des flèches, rangez-les dans des conteneurs et classez-les par étiquettes. Pas de compte, pas de cloud, pas de télémétrie : tout reste sur votre Mac.',
   },
   icon,
   screenshot: { en: canvas, fr: canvasFr },
@@ -41,7 +43,7 @@ export const nuvora: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_Nuvora',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.1.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Data', fr: 'Données' }, value: '100% local' },
@@ -61,8 +63,8 @@ export const nuvora: App = {
       screenshot: { en: canvas, fr: canvasFr },
       screenshotAlt: { en: 'A Nuvora canvas with its floating bar and minimap', fr: 'Un canvas de Nuvora avec sa barre flottante et sa miniature' },
       summary: {
-        en: 'Pan with two fingers, zoom by pinching, or switch to hand mode with a mouse. A floating bar adds every kind of item, and a minimap shows the whole canvas.',
-        fr: 'Déplacez-vous à deux doigts, zoomez en pinçant, ou passez en mode main à la souris. Une barre flottante ajoute tous les types d’éléments, et une miniature montre tout le canvas.',
+        en: 'Pan with two fingers or by holding Space, zoom by pinching, or switch to hand mode with a mouse. A floating bar adds every kind of item, and a minimap shows the whole canvas.',
+        fr: 'Déplacez-vous à deux doigts ou en maintenant Espace, zoomez en pinçant, ou passez en mode main à la souris. Une barre flottante ajoute tous les types d’éléments, et une miniature montre tout le canvas.',
       },
       points: {
         en: [
@@ -118,12 +120,39 @@ export const nuvora: App = {
         en: [
           'Containers group items, can be nested, and collapse to hide their content.',
           'A container can be shared between canvases and stay in sync, or copied.',
+          'Drop a link on one of the four dots of an item to choose the side it attaches to.',
           'Several link types can be mixed on the same canvas.',
         ],
         fr: [
           'Les conteneurs regroupent des éléments, s’imbriquent et se réduisent pour masquer leur contenu.',
           'Un conteneur peut être partagé entre plusieurs canvas et rester synchronisé, ou être copié.',
+          'Lâchez un lien sur l’un des quatre points d’un élément pour choisir le côté où il s’accroche.',
           'Plusieurs types de liens peuvent se mélanger sur un même canvas.',
+        ],
+      },
+    },
+    {
+      id: 'tags',
+      title: { en: 'Tags', fr: 'Étiquettes' },
+      heading: { en: 'Tags to sort and filter your cards', fr: 'Des étiquettes pour classer et filtrer vos cartes' },
+      glyph: 'tag',
+      color: '#f97316',
+      screenshot: { en: tags, fr: tagsFr },
+      screenshotAlt: { en: 'Tags on Nuvora cards, with the canvas filtered by a tag', fr: 'Des étiquettes sur les cartes de Nuvora, avec le canvas filtré par une étiquette' },
+      summary: {
+        en: 'Give any card one or more tags, from the details panel or the context menu, on several cards at once. Each tag has its own color, chosen automatically and editable.',
+        fr: 'Ajoutez une ou plusieurs étiquettes à n’importe quelle carte, depuis le panneau de détails ou le menu contextuel, sur plusieurs cartes à la fois. Chaque étiquette a sa couleur, choisie automatiquement et modifiable.',
+      },
+      points: {
+        en: [
+          'A filter in the header fades out the cards without the chosen tag.',
+          '⌘K finds cards by tag.',
+          'Tag colors are the same across all your canvases.',
+        ],
+        fr: [
+          'Un filtre dans l’en-tête estompe les cartes qui n’ont pas l’étiquette choisie.',
+          '⌘K retrouve les cartes par étiquette.',
+          'Les couleurs des étiquettes sont les mêmes dans tous vos canvas.',
         ],
       },
     },
@@ -188,12 +217,12 @@ export const nuvora: App = {
       points: {
         en: [
           '⌘K finds canvases by name and by content, and runs commands.',
-          'Light, dark or automatic mode, color themes, and your choice of fonts.',
+          'Light, dark or automatic mode (with a switch in the header), color themes, and your choice of fonts.',
           'Interface in English and French.',
         ],
         fr: [
           '⌘K trouve les canvas par leur nom et leur contenu, et lance les commandes.',
-          'Mode clair, sombre ou automatique, thèmes de couleur, et le choix des polices.',
+          'Mode clair, sombre ou automatique (avec un bouton dans l’en-tête), thèmes de couleur, et le choix des polices.',
           'Interface en français et en anglais.',
         ],
       },
