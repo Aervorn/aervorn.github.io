@@ -20,8 +20,8 @@ export const octopus: App = {
   slug: 'octopus',
   name: 'Octopus',
   platform: 'mac',
-  version: '1.3.0',
-  released: '2026-11-30T14:25+01:00',
+  version: '1.5.0',
+  released: '2026-12-05T16:10+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Cleanup, apps, security and system tools for your Mac.',
@@ -49,7 +49,7 @@ export const octopus: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Octopus',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '1.3.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '1.5.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'Mole' },
@@ -98,18 +98,18 @@ export const octopus: App = {
       screenshot: { en: clean, fr: cleanFr },
       screenshotAlt: { en: 'Disk cleanup with Mole in Octopus', fr: 'Nettoyage du disque avec Mole dans Octopus' },
       summary: {
-        en: 'Caches, logs, project artifacts, installer files and Time Machine snapshots. Options are checkboxes, and Mole runs in a real embedded terminal, Touch ID and sudo included.',
-        fr: 'Caches, logs, artefacts de projets, fichiers d’installation et instantanés Time Machine. Les options sont des cases à cocher, et Mole s’exécute dans un vrai terminal intégré, Touch ID et sudo compris.',
+        en: 'Caches, logs, project artifacts, old toolchains and SDKs, installer files and Time Machine snapshots. Options are checkboxes, and Mole runs in a real embedded terminal, Touch ID and sudo included.',
+        fr: 'Caches, logs, artefacts de projets, anciennes toolchains et SDK, fichiers d’installation et instantanés Time Machine. Les options sont des cases à cocher, et Mole s’exécute dans un vrai terminal intégré, Touch ID et sudo compris.',
       },
       points: {
         en: [
           'Preview first: --dry-run is checked by default on every command that deletes, and can be turned off tool by tool in Settings.',
-          'Project artifacts: pick the root folders of your projects, and Mole finds the node_modules, target and dist folders to delete.',
+          'Development leftovers: Mole finds the node_modules, target and dist folders of your projects, and Octopus lists old Rust toolchains, Android NDK versions, Xcode archives and simulator runtimes, each with its size.',
           'Every Mole command, even those missing from the mo menu, with the generated command line shown before launch.',
         ],
         fr: [
           'Aperçu d’abord : --dry-run est coché par défaut sur toutes les commandes qui suppriment, et peut être décoché outil par outil dans les Réglages.',
-          'Artefacts de projets : choisissez les dossiers racines de vos projets, et Mole y trouve les dossiers node_modules, target et dist à supprimer.',
+          'Restes de développement : Mole trouve les dossiers node_modules, target et dist de vos projets, et Octopus liste les anciennes toolchains Rust, versions de l’Android NDK, archives Xcode et runtimes des simulateurs, chacun avec sa taille.',
           'Toutes les commandes de Mole, même celles absentes du menu de mo, avec la ligne de commande générée affichée avant le lancement.',
         ],
       },
@@ -128,12 +128,12 @@ export const octopus: App = {
       },
       points: {
         en: [
-          'Startup items with their signature: enable, disable or reveal them, several at a time; apps that open at login are listed too, with leftovers of deleted apps flagged.',
+          'Startup items with their signature: enable, disable or reveal them, several at a time, and mark the ones you have checked as OK; apps that open at login are listed too, with leftovers of deleted apps flagged.',
           'Homebrew: one-click upgrades, a detailed sheet for each package, formulae and casks, services, cleanup and autoremove; apps that update themselves are flagged and left out of “Update all”.',
           'A Consistency tab finds apps updated outside Homebrew, apps installed by hand that a cask could manage, and duplicate apps.',
         ],
         fr: [
-          'Éléments de démarrage avec leur signature : activez, désactivez ou affichez-les, plusieurs à la fois ; les apps ouvertes à l’ouverture de session sont aussi listées, avec les restes d’apps supprimées signalés.',
+          'Éléments de démarrage avec leur signature : activez, désactivez ou affichez-les, plusieurs à la fois, et marquez OK ceux que vous avez vérifiés ; les apps ouvertes à l’ouverture de session sont aussi listées, avec les restes d’apps supprimées signalés.',
           'Homebrew : mises à jour en un clic, fiche détaillée de chaque paquet, formules et casks, services, nettoyage et autoremove ; les apps qui se mettent à jour seules sont signalées et laissées de côté par « Tout mettre à jour ».',
           'Un onglet Cohérence repère les apps mises à jour sans Homebrew, les apps installées à la main qu’un cask pourrait gérer, et les apps en double.',
         ],
@@ -229,12 +229,12 @@ export const octopus: App = {
       points: {
         en: [
           'A notification only when something is new; clicking it opens the right tool.',
-          'Each check has its own frequency, and the disk and cleanup thresholds are adjustable.',
+          'The number of available Homebrew updates shows next to the icon; a click lists them, a double-click opens Octopus.',
           'Opens at login straight into the menu bar, with a do-not-disturb period at night.',
         ],
         fr: [
           'Une notification seulement quand il y a du nouveau ; un clic dessus ouvre le bon outil.',
-          'Chaque vérification a sa fréquence, et les seuils du disque et du nettoyage sont réglables.',
+          'Le nombre de mises à jour Homebrew disponibles s’affiche à côté de l’icône ; un clic les liste, un double-clic ouvre Octopus.',
           'Ouverture à la connexion directement dans la barre des menus, avec une plage « ne pas déranger » la nuit.',
         ],
       },
