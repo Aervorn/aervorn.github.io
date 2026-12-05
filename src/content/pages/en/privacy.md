@@ -48,6 +48,8 @@ Nuvora collects nothing and sends nothing about you. Your canvases and the files
 
 Its only network request reads the title, image and icon of a web link you add to a canvas, once, from that site itself; this can be turned off in its settings.
 
+If you turn it on, its server for AI apps (MCP) only listens on your Mac (127.0.0.1) and requires a token; Nuvora itself sends nothing to those apps. What an AI app does with what it reads depends on that app.
+
 ## ForkWatch
 
 ForkWatch runs on your own server and sends nothing to me. Its data stays in the folder you choose on that server.

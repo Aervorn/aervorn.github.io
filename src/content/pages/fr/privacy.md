@@ -48,6 +48,8 @@ Nuvora ne collecte rien et n'envoie rien vous concernant. Vos canvas et les fich
 
 Sa seule requête réseau lit le titre, l'image et l'icône d'un lien web que vous ajoutez à un canvas, une seule fois, sur le site lui-même ; c'est désactivable dans ses réglages.
 
+Si vous l'activez, son serveur pour les applis d'IA (MCP) n'écoute que sur votre Mac (127.0.0.1) et demande un jeton ; Nuvora n'envoie rien de lui-même à ces applis. Ce qu'une appli d'IA fait de ce qu'elle lit dépend de cette appli.
+
 ## ForkWatch
 
 ForkWatch tourne sur votre propre serveur et ne m'envoie rien. Ses données restent dans le dossier que vous choisissez sur ce serveur.

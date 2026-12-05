@@ -15,16 +15,16 @@ export const nuvora: App = {
   slug: 'nuvora',
   name: 'Nuvora',
   platform: 'mac',
-  version: '0.2.0',
-  released: '2026-12-02T09:57+01:00',
+  version: '0.3.0',
+  released: '2026-12-05T18:00+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Infinite canvases for your ideas, 100% local.',
     fr: 'Des canvas infinis pour vos idées, 100 % en local.',
   },
   description: {
-    en: 'Lay out notes, voice notes, images, videos, documents and web links on infinite canvases, connect them with arrows, group them in containers and sort them with tags. No account, no cloud, no telemetry: everything stays on your Mac.',
-    fr: 'Posez notes, notes vocales, images, vidéos, documents et liens web sur des canvas infinis, reliez-les par des flèches, rangez-les dans des conteneurs et classez-les par étiquettes. Pas de compte, pas de cloud, pas de télémétrie : tout reste sur votre Mac.',
+    en: 'Lay out notes, free text, emojis, voice notes, images, videos, documents and web links on infinite canvases, connect them with arrows, group them in containers and sort them with tags. No account, no cloud, no telemetry: everything stays on your Mac.',
+    fr: 'Posez notes, texte libre, emojis, notes vocales, images, vidéos, documents et liens web sur des canvas infinis, reliez-les par des flèches, rangez-les dans des conteneurs et classez-les par étiquettes. Pas de compte, pas de cloud, pas de télémétrie : tout reste sur votre Mac.',
   },
   icon,
   screenshot: { en: canvas, fr: canvasFr },
@@ -43,15 +43,15 @@ export const nuvora: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_Nuvora',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Data', fr: 'Données' }, value: '100% local' },
     { label: { en: 'License', fr: 'Licence' }, value: 'MIT' },
   ],
   privacy: {
-    en: 'Nuvora collects nothing and sends nothing about you. Your canvases and their files stay on your Mac, and voice notes are transcribed on your Mac. Its only network requests read the preview of a web link you add, once (this can be turned off), and check for its own updates on GitHub.',
-    fr: 'Nuvora ne collecte rien et n’envoie rien vous concernant. Vos canvas et leurs fichiers restent sur votre Mac, et les notes vocales sont transcrites sur votre Mac. Ses seules requêtes réseau lisent l’aperçu d’un lien web que vous ajoutez, une seule fois (désactivable), et vérifient ses propres mises à jour sur GitHub.',
+    en: 'Nuvora collects nothing and sends nothing about you. Your canvases and their files stay on your Mac, and voice notes are transcribed on your Mac. Its only network requests read the preview of a web link you add, once (this can be turned off), and check for its own updates on GitHub. The optional server for AI apps only listens on your Mac.',
+    fr: 'Nuvora ne collecte rien et n’envoie rien vous concernant. Vos canvas et leurs fichiers restent sur votre Mac, et les notes vocales sont transcrites sur votre Mac. Ses seules requêtes réseau lisent l’aperçu d’un lien web que vous ajoutez, une seule fois (désactivable), et vérifient ses propres mises à jour sur GitHub. Le serveur facultatif pour les applis d’IA n’écoute que sur votre Mac.',
   },
   sections: [
     {
@@ -69,12 +69,14 @@ export const nuvora: App = {
       points: {
         en: [
           'Drop files from the Finder or paste anything with ⌘V: files, images, web addresses, text.',
-          'Resize from any side or corner, undo and redo everything, snap to an optional grid.',
+          'Resize from any side or corner, undo and redo everything, snap to an optional grid or to alignment guides.',
+          'Free text in Markdown and emojis, placed anywhere and handled like cards.',
           'Saved continuously, every few minutes, or only when you ask.',
         ],
         fr: [
           'Déposez des fichiers depuis le Finder ou collez n’importe quoi avec ⌘V : fichiers, images, adresses web, texte.',
-          'Redimensionnez par n’importe quel côté ou coin, annulez et rétablissez tout, alignez sur une grille facultative.',
+          'Redimensionnez par n’importe quel côté ou coin, annulez et rétablissez tout, alignez sur une grille facultative ou sur des repères d’alignement.',
+          'Texte libre en Markdown et emojis, posés n’importe où et gérés comme des cartes.',
           'Enregistrement en continu, toutes les quelques minutes, ou seulement à la demande.',
         ],
       },
@@ -199,6 +201,52 @@ export const nuvora: App = {
         fr: [
           'Les fils sont au bout d’une flèche qui part de l’élément, les parents à l’origine d’une flèche qui y arrive, les frères sont reliés sans flèche.',
           'Un clic sur un élément lié centre la vue sur lui.',
+        ],
+      },
+    },
+    {
+      id: 'capture',
+      title: { en: 'Capture & timeline', fr: 'Capture et chronologie' },
+      heading: { en: 'Capture an idea from anywhere, find it again by date', fr: 'Capturez une idée de n’importe où, retrouvez-la par date' },
+      glyph: 'keyboard',
+      color: '#0ea5e9',
+      summary: {
+        en: 'A global shortcut opens a small window to jot an idea down, another one saves the tab open in your browser. Everything lands in an Inbox canvas, ready to be sorted.',
+        fr: 'Un raccourci global ouvre une petite fenêtre pour noter une idée, un autre enregistre l’onglet ouvert dans votre navigateur. Tout arrive dans un canvas Boîte de réception, prêt à être trié.',
+      },
+      points: {
+        en: [
+          'Shortcuts can be changed in the settings; Safari, Chrome, Arc, Brave, Edge, Opera, Vivaldi and Firefox are supported.',
+          'Move or copy a card from the Inbox to any canvas with a right click.',
+          'A timeline lists the cards of the whole library by day, week or month, with a preview.',
+          'Export a canvas or the whole library as a Markdown folder, and import one back.',
+        ],
+        fr: [
+          'Les raccourcis se modifient dans les réglages ; Safari, Chrome, Arc, Brave, Edge, Opera, Vivaldi et Firefox sont pris en charge.',
+          'Déplacez ou copiez une carte de la Boîte de réception vers n’importe quel canvas d’un clic droit.',
+          'Une chronologie liste les cartes de toute la bibliothèque par jour, semaine ou mois, avec un aperçu.',
+          'Exportez un canvas ou toute la bibliothèque en dossier Markdown, et réimportez-en un.',
+        ],
+      },
+    },
+    {
+      id: 'ai',
+      title: { en: 'AI apps', fr: 'Applis d’IA' },
+      heading: { en: 'Let your AI app read and edit your canvases', fr: 'Laissez votre appli d’IA lire et modifier vos canvas' },
+      glyph: 'sparkle',
+      color: '#a855f7',
+      summary: {
+        en: 'Turn on the local MCP server in the settings, and Claude or any other MCP app can list, search, read and edit your canvases.',
+        fr: 'Activez le serveur MCP local dans les réglages, et Claude ou toute autre appli MCP peut lister, chercher, lire et modifier vos canvas.',
+      },
+      points: {
+        en: [
+          'Off by default, protected by a token, and only reachable from your Mac.',
+          'Changes appear live on the open canvas and can be undone.',
+        ],
+        fr: [
+          'Désactivé par défaut, protégé par un jeton, et joignable uniquement depuis votre Mac.',
+          'Les modifications apparaissent en direct sur le canvas ouvert et s’annulent.',
         ],
       },
     },
