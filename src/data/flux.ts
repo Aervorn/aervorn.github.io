@@ -23,8 +23,8 @@ export const flux: App = {
   slug: 'flux',
   name: 'Flux',
   platform: 'mac',
-  version: '0.11.1',
-  released: '2026-12-06T09:34+01:00',
+  version: '0.11.2',
+  released: '2026-12-06T09:50+01:00',
   selfUpdating: false,
   tagline: { en: 'A simple, good-looking RSS reader.', fr: 'Un lecteur RSS simple et joli.' },
   description: {
@@ -53,7 +53,7 @@ export const flux: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Flux',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.11.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.11.2' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'RSS · Atom · JSON' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
