@@ -23,8 +23,8 @@ export const flux: App = {
   slug: 'flux',
   name: 'Flux',
   platform: 'mac',
-  version: '0.10.1',
-  released: '2026-12-02T13:06+01:00',
+  version: '0.11.0',
+  released: '2026-12-06T08:57+01:00',
   selfUpdating: false,
   tagline: { en: 'A simple, good-looking RSS reader.', fr: 'Un lecteur RSS simple et joli.' },
   description: {
@@ -53,7 +53,7 @@ export const flux: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Flux',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.10.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.11.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'RSS · Atom · JSON' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -110,15 +110,15 @@ export const flux: App = {
       points: {
         en: [
           'Notifications of new articles, from all feeds or only the folders, feeds, smart folders and keywords you choose.',
-          'Refreshing happens in the background; an option keeps Flux in the menu bar when its window is closed.',
+          'Refreshing happens in the background; an option keeps Flux in the menu bar when its window is closed, and another launches Flux at login.',
           'Clicking a notification opens the article.',
-          'Click the menu bar icon to see the latest articles and open one; double-click it to open Flux.',
+          'Click the menu bar icon to see the latest unread articles and open one, or right-click one to mark it as read; double-click the icon to open Flux.',
         ],
         fr: [
           'Des notifications des nouveaux articles, de tous les flux ou seulement des dossiers, flux, dossiers intelligents et mots-clés choisis.',
-          'L’actualisation se fait en arrière-plan ; une option garde Flux dans la barre des menus quand sa fenêtre est fermée.',
+          'L’actualisation se fait en arrière-plan ; une option garde Flux dans la barre des menus quand sa fenêtre est fermée, et une autre lance Flux à l’ouverture de session.',
           'Un clic sur une notification ouvre l’article.',
-          'Un clic sur l’icône de la barre des menus affiche les derniers articles et en ouvre un ; un double-clic ouvre Flux.',
+          'Un clic sur l’icône de la barre des menus affiche les derniers articles non lus et en ouvre un, ou un clic droit sur l’un d’eux le marque comme lu ; un double-clic sur l’icône ouvre Flux.',
         ],
       },
       limits: {
