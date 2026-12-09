@@ -50,6 +50,12 @@ Its only network request reads the title, image and icon of a web link you add t
 
 If you turn it on, its server for AI apps (MCP) only listens on your Mac (127.0.0.1) and requires a token; Nuvora itself sends nothing to those apps. What an AI app does with what it reads depends on that app.
 
+## Glypho
+
+Glypho collects nothing and sends nothing about you. Your icons stay in the folder you choose (which can be on your own iCloud Drive), with no account and no analytics.
+
+Its only network requests are the ones you trigger: an online icon search, sent to the service you pick (macOSicons, selfh.st/icons, Dashboard Icons or Iconify), and an import from a web address, made from that address itself. The key for macOSicons, if you use it, is one you enter yourself.
+
 ## ForkWatch
 
 ForkWatch runs on your own server and sends nothing to me. Its data stays in the folder you choose on that server.
@@ -58,8 +64,8 @@ It contacts the Git hosts of the repositories you watch to check for changes. If
 
 ## Downloads and updates
 
-The apps are downloaded from GitHub. GitHub may record the download like any other request. Flux, Vestora, Octopus and LabPanel check their GitHub repository once a day for a new version, and Nuvora each time it starts; this can be turned off in their settings.
+The apps are downloaded from GitHub. GitHub may record the download like any other request. Flux, Vestora, Octopus and LabPanel check their GitHub repository once a day for a new version, and Nuvora and Glypho each time they start; this can be turned off in their settings.
 
 ## Contact
 
-For any question, open an issue on the GitHub repository of the app concerned: [Navloom](https://github.com/Aervorn/MacOS_Navloom/issues), [Flux](https://github.com/Aervorn/MacOS_Flux/issues), [Vestora](https://github.com/Aervorn/MacOS_Vestora/issues), [Octopus](https://github.com/Aervorn/MacOS_Octopus/issues), [LabPanel](https://github.com/Aervorn/MacOS_LabPanel/issues), [Nuvora](https://github.com/Aervorn/MacOS_Nuvora/issues) or [ForkWatch](https://github.com/Aervorn/Docker_ForkWatch/issues).
+For any question, open an issue on the GitHub repository of the app concerned: [Navloom](https://github.com/Aervorn/MacOS_Navloom/issues), [Flux](https://github.com/Aervorn/MacOS_Flux/issues), [Vestora](https://github.com/Aervorn/MacOS_Vestora/issues), [Octopus](https://github.com/Aervorn/MacOS_Octopus/issues), [LabPanel](https://github.com/Aervorn/MacOS_LabPanel/issues), [Nuvora](https://github.com/Aervorn/MacOS_Nuvora/issues), [Glypho](https://github.com/Aervorn/MacOS_Glypho/issues) or [ForkWatch](https://github.com/Aervorn/Docker_ForkWatch/issues).
