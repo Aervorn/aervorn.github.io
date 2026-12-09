@@ -16,7 +16,7 @@ export const glypho: App = {
   name: 'Glypho',
   platform: 'mac',
   version: '0.2.0',
-  released: '2026-12-09T21:30+01:00',
+  released: '2026-12-09T21:06+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your icons, tidy, tagged and ready to export.',
