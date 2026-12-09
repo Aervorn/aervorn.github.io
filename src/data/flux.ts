@@ -23,8 +23,8 @@ export const flux: App = {
   slug: 'flux',
   name: 'Flux',
   platform: 'mac',
-  version: '0.11.2',
-  released: '2026-12-06T09:50+01:00',
+  version: '0.12.0',
+  released: '2026-12-09T21:34+01:00',
   selfUpdating: false,
   tagline: { en: 'A simple, good-looking RSS reader.', fr: 'Un lecteur RSS simple et joli.' },
   description: {
@@ -41,7 +41,7 @@ export const flux: App = {
   features: [
     { label: { en: 'Full articles', fr: 'Articles complets' }, color: '#ff6a3d' },
     { label: { en: 'Similar stories', fr: 'Articles similaires' }, color: '#ffb054' },
-    { label: { en: 'Seven themes', fr: 'Sept thèmes' }, color: '#e8336b' },
+    { label: { en: 'Light, dark & accents', fr: 'Clair, sombre et accents' }, color: '#e8336b' },
     { label: { en: 'Notifications', fr: 'Notifications' }, color: '#f97316' },
     { label: { en: 'AI summaries', fr: 'Résumés par IA' }, color: '#8b5cf6' },
     { label: { en: 'Tags', fr: 'Tags' }, color: '#a855f7' },
@@ -53,7 +53,7 @@ export const flux: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Flux',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.11.2' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.12.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'RSS · Atom · JSON' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -163,14 +163,14 @@ export const flux: App = {
         en: [
           'Thumbnails from the feed, the article’s first image or the page preview.',
           'Search the current view in the title, the text or both, and choose 0 to 4 summary lines in the list.',
-          'Seven themes (light, sepia, dawn, dark, pure black, Nord, forest), day and night themes in automatic mode, an accent color, and a choice of fonts.',
+          'A light, dark or automatic appearance, seven accent colors (macOS, Aurora, Ocean, Forest, Sunset, Rose, Graphite), and a choice of fonts.',
           'Hide read articles with one button in the toolbar.',
           'Select several articles with ⌘-click or ⇧-click and act on them at once.',
         ],
         fr: [
           'Vignettes tirées du flux, de la première image de l’article ou de l’aperçu de la page.',
           'Recherche dans le titre, le texte ou les deux pour la vue en cours, et de 0 à 4 lignes de résumé dans la liste.',
-          'Sept thèmes (clair, sépia, aube, sombre, noir pur, Nord, forêt), thèmes de jour et de nuit en automatique, une couleur d’accent et un choix de polices.',
+          'Une apparence claire, sombre ou automatique, sept couleurs d’accent (macOS, Aurore, Océan, Forêt, Crépuscule, Rose, Graphite) et un choix de polices.',
           'Masquez les articles lus d’un clic dans la barre d’outils.',
           'Sélectionnez plusieurs articles avec ⌘-clic ou ⇧-clic et agissez sur eux d’un coup.',
         ],
