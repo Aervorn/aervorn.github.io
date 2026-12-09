@@ -15,16 +15,16 @@ export const glypho: App = {
   slug: 'glypho',
   name: 'Glypho',
   platform: 'mac',
-  version: '0.1.0',
-  released: '2026-12-08T17:21+01:00',
+  version: '0.2.0',
+  released: '2026-12-09T21:30+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your icons, tidy, tagged and ready to export.',
     fr: 'Vos icônes, rangées, taguées et prêtes à exporter.',
   },
   description: {
-    en: 'Drop your SVG, PNG, ICO or ICNS files into a library that is just a folder you choose, sort them with tags shown as folders, find any of them in a second, preview them on a light, dark or transparent background and export them in the format you need. Your files stay readable in the Finder, and the library can live on iCloud Drive.',
-    fr: 'Déposez vos fichiers SVG, PNG, ICO ou ICNS dans une bibliothèque qui n’est qu’un dossier de votre choix, rangez-les avec des tags affichés comme des dossiers, retrouvez n’importe lequel en une seconde, prévisualisez-les sur un fond clair, sombre ou transparent et exportez-les dans le format dont vous avez besoin. Vos fichiers restent lisibles dans le Finder, et la bibliothèque peut vivre sur iCloud Drive.',
+    en: 'Drop your SVG, PNG, ICO or ICNS files into a library that is just a folder you choose, sort them with tags shown as folders, find any of them in a second, preview them on a light, dark or transparent background and export them in the format you need. Your files stay in a plain folder you can browse in the Finder, and the library can live on iCloud Drive.',
+    fr: 'Déposez vos fichiers SVG, PNG, ICO ou ICNS dans une bibliothèque qui n’est qu’un dossier de votre choix, rangez-les avec des tags affichés comme des dossiers, retrouvez n’importe lequel en une seconde, prévisualisez-les sur un fond clair, sombre ou transparent et exportez-les dans le format dont vous avez besoin. Vos fichiers restent dans un simple dossier que vous pouvez parcourir dans le Finder, et la bibliothèque peut vivre sur iCloud Drive.',
   },
   icon,
   screenshot: { en: home, fr: homeFr },
@@ -46,15 +46,15 @@ export const glypho: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Glypho',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.1.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'SVG · PNG · ICO · ICNS' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
     { label: { en: 'License', fr: 'Licence' }, value: 'MIT' },
   ],
   privacy: {
-    en: 'Glypho collects nothing and sends nothing about you: no account, no analytics, no tracking. Your icons stay in the folder you chose. Its only network requests check for a new version on GitHub (this can be turned off) and the ones you trigger yourself: an online icon search, sent to the service you pick, or an import from a web address.',
-    fr: 'Glypho ne collecte rien et n’envoie rien vous concernant : pas de compte, pas de statistiques, pas de pistage. Vos icônes restent dans le dossier que vous avez choisi. Ses seules requêtes réseau vérifient s’il existe une nouvelle version sur GitHub (désactivable) et celles que vous déclenchez vous-même : une recherche d’icônes en ligne, envoyée au service que vous choisissez, ou un import depuis une adresse web.',
+    en: 'Glypho collects nothing and sends nothing about you: no account, no analytics, no tracking. Your icons stay in the folder you chose. Its only network requests check for a new version on GitHub (this can be turned off) and the ones you trigger yourself: an online icon search, sent to the service you pick, an import from a web address, or a favicon download from the sites you type.',
+    fr: 'Glypho ne collecte rien et n’envoie rien vous concernant : pas de compte, pas de statistiques, pas de pistage. Vos icônes restent dans le dossier que vous avez choisi. Ses seules requêtes réseau vérifient s’il existe une nouvelle version sur GitHub (désactivable) et celles que vous déclenchez vous-même : une recherche d’icônes en ligne, envoyée au service que vous choisissez, un import depuis une adresse web, ou un téléchargement de favicons depuis les sites que vous saisissez.',
   },
   notice: {
     en: 'Glypho’s online search queries macOSicons, selfh.st/icons, Dashboard Icons and Iconify; it isn’t affiliated with these services, and each icon keeps its own author and license.',
@@ -70,21 +70,27 @@ export const glypho: App = {
       screenshot: { en: home, fr: homeFr },
       screenshotAlt: { en: 'The icon grid in Glypho', fr: 'La grille d’icônes dans Glypho' },
       summary: {
-        en: 'Choose a folder on first launch. Your icon files keep readable names in an Icons folder you can browse in the Finder, and the information Glypho adds is stored in a hidden folder next to it.',
-        fr: 'Choisissez un dossier au premier lancement. Vos fichiers d’icônes gardent des noms lisibles dans un dossier Icons que vous pouvez parcourir dans le Finder, et les informations ajoutées par Glypho sont rangées dans un dossier caché à côté.',
+        en: 'Choose a folder on first launch. Your icon files sit in an Icons folder you can browse in the Finder, and the information Glypho adds (names, tags, metadata) is stored in a hidden folder next to it. Files have random names, so several icons can share the same name.',
+        fr: 'Choisissez un dossier au premier lancement. Vos fichiers d’icônes sont dans un dossier Icons que vous pouvez parcourir dans le Finder, et les informations ajoutées par Glypho (noms, tags, métadonnées) sont rangées dans un dossier caché à côté. Les fichiers ont des noms aléatoires : plusieurs icônes peuvent donc porter le même nom.',
       },
       points: {
         en: [
           'Drag and drop files, or whole folders with their subfolders, to import SVG, PNG, ICO, ICNS, JPEG, GIF, WebP, BMP and TIFF.',
           'A file whose content is already in the library is never imported twice, whatever its name.',
+          'A progress bar with a Cancel button follows every import, so even a folder of 250 icons never looks stuck.',
+          'Select icons by dragging a frame on the grid, and edit the author, license, source, date and notes of many icons at once.',
           'Each icon has its own small information file, so two Macs editing different icons never touch the same file: the library can live on iCloud Drive.',
           'Files added or removed from the Finder are picked up when you come back to Glypho.',
+          'Optimize size: oversized images are shrunk, PNGs recompressed and SVGs cleaned up, and the originals go to the Trash.',
         ],
         fr: [
           'Glissez-déposez des fichiers, ou des dossiers entiers avec leurs sous-dossiers, pour importer SVG, PNG, ICO, ICNS, JPEG, GIF, WebP, BMP et TIFF.',
           'Un fichier dont le contenu est déjà dans la bibliothèque n’est jamais importé deux fois, quel que soit son nom.',
+          'Une barre de progression avec un bouton Annuler suit chaque import : même un dossier de 250 icônes ne ressemble jamais à un plantage.',
+          'Sélectionnez des icônes en traçant un cadre sur la grille, et modifiez l’auteur, la licence, la source, la date et les notes de plusieurs icônes à la fois.',
           'Chaque icône a son propre petit fichier d’informations : deux Mac qui modifient des icônes différentes ne touchent jamais le même fichier, et la bibliothèque peut vivre sur iCloud Drive.',
           'Les fichiers ajoutés ou retirés depuis le Finder sont pris en compte quand vous revenez dans Glypho.',
+          'Optimiser la taille : les images trop grandes sont réduites, les PNG recompressés et les SVG nettoyés, et les originaux vont à la Corbeille.',
         ],
       },
       limits: {
@@ -107,13 +113,13 @@ export const glypho: App = {
       points: {
         en: [
           'Drag icons onto a tag, reorder tags, and drop a tag on another to make sub-tags.',
-          'Instant search in names, file names, tags, author, license, source, notes, format and dimensions.',
+          'Instant search in names, tags, author, license, source, notes, format and dimensions.',
           'Smart collections: save a search and it stays in the sidebar and updates by itself.',
           'Favorites, recently added, untagged, and one entry per format.',
         ],
         fr: [
           'Glissez des icônes sur un tag, réorganisez les tags, et glissez un tag sur un autre pour créer des sous-tags.',
-          'Recherche instantanée dans les noms, les noms de fichiers, les tags, l’auteur, la licence, la source, les notes, le format et les dimensions.',
+          'Recherche instantanée dans les noms, les tags, l’auteur, la licence, la source, les notes, le format et les dimensions.',
           'Collections intelligentes : enregistrez une recherche, elle reste dans la barre latérale et se met à jour toute seule.',
           'Favoris, ajoutées récemment, sans tag, et une entrée par format.',
         ],
@@ -183,11 +189,13 @@ export const glypho: App = {
         en: [
           'macOSicons needs a free personal key, which you enter yourself.',
           'Iconify icons are imported as SVG, in the color you choose.',
+          'Download the favicons of one or several websites: type the sites, Glypho finds each one’s icon.',
           'You can also import from a web address, or paste files, an image, SVG code or a link.',
         ],
         fr: [
           'macOSicons demande une clé personnelle gratuite, que vous saisissez vous-même.',
           'Les icônes d’Iconify sont importées en SVG, dans la couleur de votre choix.',
+          'Téléchargez les favicons d’un ou plusieurs sites : saisissez les sites, Glypho trouve l’icône de chacun.',
           'Vous pouvez aussi importer depuis une adresse web, ou coller des fichiers, une image, du code SVG ou un lien.',
         ],
       },

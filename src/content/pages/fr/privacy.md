@@ -54,7 +54,7 @@ Si vous l'activez, son serveur pour les applis d'IA (MCP) n'écoute que sur votr
 
 Glypho ne collecte rien et n'envoie rien vous concernant. Vos icônes restent dans le dossier que vous choisissez (qui peut être dans votre propre iCloud Drive), sans compte ni statistiques.
 
-Ses seules requêtes réseau sont celles que vous déclenchez : une recherche d'icônes en ligne, envoyée au service que vous choisissez (macOSicons, selfh.st/icons, Dashboard Icons ou Iconify), et un import depuis une adresse web, fait auprès de cette adresse elle-même. La clé de macOSicons, si vous l'utilisez, est celle que vous saisissez vous-même.
+Ses seules requêtes réseau sont celles que vous déclenchez : une recherche d'icônes en ligne, envoyée au service que vous choisissez (macOSicons, selfh.st/icons, Dashboard Icons ou Iconify), un import depuis une adresse web, fait auprès de cette adresse elle-même, et un téléchargement de favicons, fait auprès des sites que vous saisissez. La clé de macOSicons, si vous l'utilisez, est celle que vous saisissez vous-même.
 
 ## ForkWatch
 

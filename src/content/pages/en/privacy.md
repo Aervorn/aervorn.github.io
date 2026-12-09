@@ -54,7 +54,7 @@ If you turn it on, its server for AI apps (MCP) only listens on your Mac (127.0.
 
 Glypho collects nothing and sends nothing about you. Your icons stay in the folder you choose (which can be on your own iCloud Drive), with no account and no analytics.
 
-Its only network requests are the ones you trigger: an online icon search, sent to the service you pick (macOSicons, selfh.st/icons, Dashboard Icons or Iconify), and an import from a web address, made from that address itself. The key for macOSicons, if you use it, is one you enter yourself.
+Its only network requests are the ones you trigger: an online icon search, sent to the service you pick (macOSicons, selfh.st/icons, Dashboard Icons or Iconify), an import from a web address, made from that address itself, and a favicon download, made from the sites you type. The key for macOSicons, if you use it, is one you enter yourself.
 
 ## ForkWatch
 
