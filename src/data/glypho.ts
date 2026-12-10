@@ -15,8 +15,8 @@ export const glypho: App = {
   slug: 'glypho',
   name: 'Glypho',
   platform: 'mac',
-  version: '0.2.0',
-  released: '2026-12-09T21:06+01:00',
+  version: '0.2.1',
+  released: '2026-12-10T21:16+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your icons, tidy, tagged and ready to export.',
@@ -46,7 +46,7 @@ export const glypho: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Glypho',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.2.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'SVG · PNG · ICO · ICNS' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
