@@ -94,8 +94,8 @@ export const glypho: App = {
         ],
       },
       limits: {
-        en: ['Deleting an icon moves its files to the Trash: nothing is ever erased for good.'],
-        fr: ['Supprimer une icône met ses fichiers à la Corbeille : rien n’est jamais effacé définitivement.'],
+        en: ['Deleting an icon in Glypho moves its file to the Trash, but its name, tags and information are erased: restoring the file does not bring them back.'],
+        fr: ['Supprimer une icône dans Glypho met son fichier à la Corbeille, mais son nom, ses tags et ses informations sont effacés : restaurer le fichier ne les rend pas.'],
       },
     },
     {
