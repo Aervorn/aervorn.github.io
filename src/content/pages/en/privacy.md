@@ -1,7 +1,7 @@
 ---
 title: Privacy
 description: What this website and the Aervorn apps collect about you. In short, nothing.
-updated: 2026-12-02
+updated: 2026-12-11
 ---
 
 The short version: **neither this website nor my apps collect anything about you.** No account, no analytics, no advertising, no tracking cookies.
@@ -40,7 +40,7 @@ The only network requests it makes itself check the latest Mole version on GitHu
 
 LabPanel collects nothing and sends nothing about you. It opens the web interfaces of your own services, at the addresses you enter, and their cookies stay on your Mac, separately for each service. Logins saved for automatic sign-in are kept in your macOS keychain.
 
-Besides your services' pages, its only network requests check once a minute that each service responds and download the official service icons once (Dashboard Icons, via jsDelivr).
+Besides your services' pages, its only network requests check once a minute that each service responds and download the official service icons, which are then cached (Dashboard Icons, via jsDelivr).
 
 ## Nuvora
 

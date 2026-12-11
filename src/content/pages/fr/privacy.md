@@ -1,7 +1,7 @@
 ---
 title: Confidentialité
 description: Ce que ce site et les applis Aervorn collectent à votre sujet. En bref, rien.
-updated: 2026-12-02
+updated: 2026-12-11
 ---
 
 En bref : **ni ce site ni mes applis ne collectent quoi que ce soit à votre sujet.** Pas de compte, pas de statistiques, pas de publicité, pas de cookies de suivi.
@@ -40,7 +40,7 @@ Les seules requêtes réseau qu'il fait lui-même vérifient la dernière versio
 
 LabPanel ne collecte rien et n'envoie rien vous concernant. Il ouvre les interfaces web de vos propres services, aux adresses que vous saisissez, et leurs cookies restent sur votre Mac, séparément pour chaque service. Les identifiants enregistrés pour la connexion automatique sont gardés dans votre trousseau macOS.
 
-En dehors des pages de vos services, ses seules requêtes réseau vérifient une fois par minute que chaque service répond et téléchargent une seule fois les icônes officielles des services (Dashboard Icons, via jsDelivr).
+En dehors des pages de vos services, ses seules requêtes réseau vérifient une fois par minute que chaque service répond et téléchargent les icônes officielles des services, ensuite gardées en cache (Dashboard Icons, via jsDelivr).
 
 ## Nuvora
 
