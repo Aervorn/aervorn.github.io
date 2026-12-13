@@ -15,7 +15,7 @@ export const vestora: App = {
   name: 'Vestora',
   platform: 'mac',
   version: '0.2.0',
-  released: '2026-12-13T20:00+01:00',
+  released: '2026-12-13T20:50+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Track your RSUs and the French tax on selling them.',
