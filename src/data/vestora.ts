@@ -14,8 +14,8 @@ export const vestora: App = {
   slug: 'vestora',
   name: 'Vestora',
   platform: 'mac',
-  version: '0.1.1',
-  released: '2026-11-05T07:01+01:00',
+  version: '0.2.0',
+  released: '2026-12-13T20:00+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Track your RSUs and the French tax on selling them.',
@@ -42,7 +42,7 @@ export const vestora: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_Vestora',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.1.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'FR' },
     { label: { en: 'Tax rules', fr: 'Fiscalité' }, value: 'France' },
@@ -74,12 +74,14 @@ export const vestora: App = {
           'Stock price from one day to the full history, with the prices of your vestings.',
           'Upcoming vestings, breakdown by grant and latest sales.',
           'Price, €/$ rate and New York Stock Exchange hours in Paris time.',
+          'A timeline of vestings, shares becoming sellable and sales.',
           'The price and your shares’ value can also live in the menu bar.',
         ],
         fr: [
           'Le cours sur un jour ou tout l’historique, avec les prix de vos vestings.',
           'Les prochains vestings, la répartition par attribution et les dernières ventes.',
           'Le cours, le taux €/$ et les horaires de la Bourse de New York à l’heure de Paris.',
+          'Une frise des vestings, des cessibilités et des ventes.',
           'Le cours et la valeur de vos actions peuvent aussi s’afficher dans la barre des menus.',
         ],
       },
@@ -212,16 +214,16 @@ export const vestora: App = {
       glyph: 'eye',
       color: '#8b5cf6',
       summary: {
-        en: 'Hidden mode replaces amounts and share counts with dots. Vestora starts hidden and hides again whenever the screen locks or the Mac sleeps.',
-        fr: 'Le mode masqué remplace les montants et les nombres d’actions par des points. Vestora démarre masqué et se masque à chaque verrouillage de l’écran ou mise en veille.',
+        en: 'Hidden mode replaces amounts and share counts with dots. Vestora opens hidden, and locks when the screen locks or the Mac sleeps.',
+        fr: 'Le mode masqué remplace les montants et les nombres d’actions par des points. Vestora s’ouvre masqué, et se verrouille avec l’écran ou à la mise en veille.',
       },
       points: {
         en: [
-          'Optional Touch ID lock at launch and on wake.',
+          'Data encrypted on your Mac, opened with your password or Touch ID.',
           'Demo mode with a fictitious portfolio, to show the app without your data.',
         ],
         fr: [
-          'Verrou Touch ID facultatif au lancement et au réveil.',
+          'Données chiffrées sur votre Mac, ouvertes avec votre mot de passe ou Touch ID.',
           'Mode démo avec un portefeuille fictif, pour montrer l’appli sans vos données.',
         ],
       },
@@ -239,11 +241,11 @@ export const vestora: App = {
       points: {
         en: [
           'AES-256-GCM encryption with a key derived from your password: without it, an archive is unreadable, on iCloud too.',
-          'Restoring shows what an archive contains and keeps a safety copy of your current data first.',
+          'Before restoring, Vestora keeps a safety copy of your current data.',
         ],
         fr: [
           'Chiffrement AES-256-GCM avec une clé dérivée de votre mot de passe : sans lui, une archive est illisible, sur iCloud aussi.',
-          'La restauration montre le contenu de l’archive et garde d’abord une copie de sécurité de vos données.',
+          'Avant une restauration, Vestora garde une copie de sécurité de vos données.',
         ],
       },
       limits: {
