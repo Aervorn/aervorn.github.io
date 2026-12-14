@@ -20,8 +20,8 @@ export const octopus: App = {
   slug: 'octopus',
   name: 'Octopus',
   platform: 'mac',
-  version: '1.5.1',
-  released: '2026-12-10T12:18+01:00',
+  version: '1.6.0',
+  released: '2026-12-14T18:18+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Cleanup, apps, security and system tools for your Mac.',
@@ -49,7 +49,7 @@ export const octopus: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Octopus',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '1.5.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '1.6.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'Mole' },
@@ -153,12 +153,12 @@ export const octopus: App = {
       },
       points: {
         en: [
-          'Disk explorer: a fast native scan of your Mac or of a folder, as rings or rectangles, with the biggest files, old large files and development artifacts.',
+          'Disk explorer: a fast native scan of your Mac or of a folder, as rings or rectangles, with the biggest files, old large files and development artifacts; your last five folders are one click away.',
           'Optimize: refreshes system caches and services, and runs risk-free maintenance tasks.',
           'History of Mole’s recent operations and deletions.',
         ],
         fr: [
-          'Explorateur de disque : une analyse native et rapide du Mac ou d’un dossier, en anneaux ou en rectangles, avec les plus gros fichiers, les fichiers anciens et volumineux, et les artefacts de développement.',
+          'Explorateur de disque : une analyse native et rapide du Mac ou d’un dossier, en anneaux ou en rectangles, avec les plus gros fichiers, les fichiers anciens et volumineux, et les artefacts de développement ; vos cinq derniers dossiers se relancent en un clic.',
           'Optimiser : rafraîchit les caches et services système, et lance les tâches d’entretien sans risque.',
           'Historique des opérations et suppressions récentes de Mole.',
         ],
@@ -205,12 +205,12 @@ export const octopus: App = {
         en: [
           'Network ports: which process listens on which port, root processes included, with Touch ID.',
           'Network: Wi-Fi signal and channel, live throughput, speed test, devices on your local network with their names and makers, diagnostics and the hosts file editor.',
-          'Hidden settings for Finder, screenshots and the Dock, without defaults write.',
+          'Hidden settings for Finder, screenshots and the Dock, without defaults write, including a free value for the Dock’s appearance delay.',
         ],
         fr: [
           'Ports réseau : quel processus écoute sur quel port, processus root compris, avec Touch ID.',
           'Réseau : signal et canal Wi-Fi, débit en direct, test de débit, appareils du réseau local avec leurs noms et fabricants, diagnostic et éditeur du fichier hosts.',
-          'Réglages cachés du Finder, des captures d’écran et du Dock, sans defaults write.',
+          'Réglages cachés du Finder, des captures d’écran et du Dock, sans defaults write, avec un délai d’apparition du Dock à saisir librement.',
         ],
       },
     },
