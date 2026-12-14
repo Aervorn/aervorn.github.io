@@ -15,8 +15,8 @@ export const labpanel: App = {
   slug: 'labpanel',
   name: 'LabPanel',
   platform: 'mac',
-  version: '0.3.1',
-  released: '2026-12-11T17:00+01:00',
+  version: '0.3.2',
+  released: '2026-12-14T17:34+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your homelab’s web interfaces in one Mac window.',
@@ -44,7 +44,7 @@ export const labpanel: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_LabPanel',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.2' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'WebKit' },
@@ -169,12 +169,12 @@ export const labpanel: App = {
         en: [
           'Pop-up windows (Proxmox’s noVNC console…), downloads, file uploads and HTTP passwords work as in a browser.',
           'Inactive tabs can be unloaded to free memory and reopen at the same page; Proxmox is exempt by default.',
-          'Page zoom per service, and light or dark mode passed on to pages that support it.',
+          'Page zoom per service in 5% steps, and light or dark mode passed on to pages that support it.',
         ],
         fr: [
           'Fenêtres surgissantes (console noVNC de Proxmox…), téléchargements, envoi de fichiers et mots de passe HTTP fonctionnent comme dans un navigateur.',
           'Les onglets inactifs peuvent être déchargés pour libérer la mémoire et rouvrent à la même page ; Proxmox est exempté par défaut.',
-          'Zoom par service, et mode clair ou sombre transmis aux pages qui le gèrent.',
+          'Zoom par service par pas de 5 %, et mode clair ou sombre transmis aux pages qui le gèrent.',
         ],
       },
     },
