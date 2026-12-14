@@ -15,8 +15,8 @@ export const nuvora: App = {
   slug: 'nuvora',
   name: 'Nuvora',
   platform: 'mac',
-  version: '0.4.0',
-  released: '2026-12-10T16:00+01:00',
+  version: '0.4.1',
+  released: '2026-12-14T18:00+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Infinite canvases for your ideas, 100% local.',
@@ -43,7 +43,7 @@ export const nuvora: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_Nuvora',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.4.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.4.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Data', fr: 'Données' }, value: '100% local' },
