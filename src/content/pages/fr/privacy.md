@@ -16,7 +16,7 @@ Le site est hébergé par [GitHub Pages](https://pages.github.com). Comme tout h
 
 Navloom ne collecte rien et n'envoie rien vous concernant. Il lit les favoris, les icônes et quelques réglages de vos navigateurs (noms des profils, état de la synchro) sur votre Mac, et ne les modifie que lorsque vous le demandez.
 
-Les seules requêtes réseau sont faites par FaviconSync et Ghosts, directement vers les sites de vos propres favoris, pour récupérer leurs icônes ou vérifier qu'ils répondent. Rien ne passe par un serveur à moi.
+Les seules requêtes réseau sont faites par la recherche d'icônes et la vérification des liens, directement vers les sites de vos propres favoris, pour récupérer leurs icônes ou vérifier qu'ils répondent. Rien ne passe par un serveur à moi.
 
 ## Flux
 

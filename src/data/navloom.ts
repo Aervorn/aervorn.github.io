@@ -35,9 +35,9 @@ export const navloom: App = {
   screenshotAlt: { en: 'Navloom home screen listing its tools', fr: 'Accueil de Navloom avec la liste de ses outils' },
   accent: ['#a78bfa', '#60a5fa'],
   features: [
-    { label: { en: 'FaviconSync', fr: 'FaviconSync' }, color: '#fb923c' },
-    { label: { en: 'Twins', fr: 'Twins' }, color: '#60a5fa' },
-    { label: { en: 'Ghosts', fr: 'Ghosts' }, color: '#4ade80' },
+    { label: { en: 'No icon', fr: 'Sans icône' }, color: '#fb923c' },
+    { label: { en: 'Duplicates', fr: 'Doublons' }, color: '#60a5fa' },
+    { label: { en: 'Dead links', fr: 'Liens morts' }, color: '#4ade80' },
     { label: { en: 'Echo', fr: 'Echo' }, color: '#facc15' },
     { label: { en: 'Ferry', fr: 'Ferry' }, color: '#a78bfa' },
   ],
@@ -52,8 +52,8 @@ export const navloom: App = {
     { label: { en: 'License', fr: 'Licence' }, value: 'MIT' },
   ],
   privacy: {
-    en: 'Navloom collects nothing and sends nothing about you. The only network requests are those of FaviconSync and Ghosts, sent straight to the websites of your own bookmarks, and the daily update check, which only downloads the list of versions from GitHub.',
-    fr: 'Navloom ne collecte rien et n’envoie rien vous concernant. Les seules requêtes réseau sont celles de FaviconSync et Ghosts, envoyées directement aux sites de vos propres favoris, et la recherche quotidienne de mises à jour, qui télécharge seulement la liste des versions depuis GitHub.',
+    en: 'Navloom collects nothing and sends nothing about you. The only network requests are those of the icon search and the dead-link check, sent straight to the websites of your own bookmarks, and the daily update check, which only downloads the list of versions from GitHub.',
+    fr: 'Navloom ne collecte rien et n’envoie rien vous concernant. Les seules requêtes réseau sont celles de la recherche d’icônes et de la vérification des liens, envoyées directement aux sites de vos propres favoris, et la recherche quotidienne de mises à jour, qui télécharge seulement la liste des versions depuis GitHub.',
   },
   sections: [
     {
@@ -65,36 +65,38 @@ export const navloom: App = {
       screenshot: { en: home, fr: homeFr },
       screenshotAlt: { en: 'Navloom home screen', fr: 'Accueil de Navloom' },
       summary: {
-        en: 'Navloom works on the files of your Chromium browsers, right on your Mac. Pick a browser and a profile, run an analysis, review the results, then decide what to change.',
-        fr: 'Navloom travaille sur les fichiers de vos navigateurs Chromium, directement sur votre Mac. Choisissez un navigateur et un profil, lancez une analyse, vérifiez les résultats, puis décidez de ce qu’il faut modifier.',
+        en: 'Navloom works on the files of your Chromium browsers, right on your Mac. Pick a browser profile once in the sidebar, then work on its bookmarks in one library: all bookmarks, those to fix, with no icon, duplicates, dead links.',
+        fr: 'Navloom travaille sur les fichiers de vos navigateurs Chromium, directement sur votre Mac. Choisissez un profil de navigateur une fois pour toutes dans la barre latérale, puis travaillez sur ses favoris dans une seule bibliothèque : tous les favoris, à corriger, sans icône, doublons, liens morts.',
       },
       points: {
         en: [
           'Analyses never change anything: you always review before writing.',
+          'Deletions from any view go into a basket you review, then delete in one go.',
           'Every write is preceded by a backup you can restore in one click.',
-          'Native SwiftUI interface, in English and French.',
+          'Rebuilt with Tauri, Rust and React: light or dark, in English and French.',
         ],
         fr: [
           'Une analyse ne modifie jamais rien : vous vérifiez toujours avant d’écrire.',
+          'Les suppressions, depuis n’importe quelle vue, passent par un panier que vous vérifiez avant de tout supprimer d’un coup.',
           'Chaque écriture est précédée d’une sauvegarde, restaurable en un clic.',
-          'Interface native en SwiftUI, en français et en anglais.',
+          'Reconstruite avec Tauri, Rust et React : claire ou sombre, en français et en anglais.',
         ],
       },
     },
     {
       id: 'faviconsync',
-      title: { en: 'FaviconSync', fr: 'FaviconSync' },
+      title: { en: 'No icon', fr: 'Sans icône' },
       heading: { en: 'Bring back missing favicons', fr: 'Récupérer les favicons manquants' },
       glyph: 'star',
       color: '#fb923c',
       screenshot: { en: faviconsync, fr: faviconsyncFr },
       screenshotAlt: {
-        en: 'FaviconSync results sorted into fetched, no favicon and failures',
-        fr: 'Résultats de FaviconSync classés en récupérés, sans favicon et échecs',
+        en: 'No icon results sorted into fetched, no favicon and failures',
+        fr: 'Résultats de « Sans icône » classés en récupérés, sans favicon et échecs',
       },
       summary: {
-        en: 'After switching browsers or importing bookmarks, many end up without an icon. FaviconSync finds them, fetches the icons from the websites and writes them into the browser’s icon database.',
-        fr: 'Après un changement de navigateur ou un import, beaucoup de favoris se retrouvent sans icône. FaviconSync les repère, récupère les icônes sur les sites et les écrit dans la base d’icônes du navigateur.',
+        en: 'After switching browsers or importing bookmarks, many end up without an icon. Navloom finds them, fetches the icons from the websites and writes them into the browser’s icon database.',
+        fr: 'Après un changement de navigateur ou un import, beaucoup de favoris se retrouvent sans icône. Navloom les repère, récupère les icônes sur les sites et les écrit dans la base d’icônes du navigateur.',
       },
       points: {
         en: [
@@ -121,24 +123,24 @@ export const navloom: App = {
     },
     {
       id: 'twins',
-      title: { en: 'Twins', fr: 'Twins' },
+      title: { en: 'Duplicates', fr: 'Doublons' },
       heading: { en: 'Find duplicate bookmarks', fr: 'Trouver les favoris en double' },
       glyph: 'twins',
       color: '#3b82f6',
       screenshot: { en: twins, fr: twinsFr },
-      screenshotAlt: { en: 'Twins grouping bookmarks with the same URL', fr: 'Twins regroupant les favoris de même adresse' },
+      screenshotAlt: { en: 'Duplicates grouping bookmarks with the same URL', fr: 'Doublons regroupant les favoris de même adresse' },
       summary: {
-        en: 'Twins groups the bookmarks that point to exactly the same URL and deletes the copies you check.',
-        fr: 'Twins regroupe les favoris qui pointent exactement vers la même adresse et supprime les copies que vous cochez.',
+        en: 'Duplicates groups the bookmarks that point to exactly the same URL and deletes the copies you check.',
+        fr: 'Doublons regroupe les favoris qui pointent exactement vers la même adresse et supprime les copies que vous cochez.',
       },
       points: {
         en: [
           'One copy of each group always stays: you can’t delete them all by mistake.',
-          'A shortcut keeps the first bookmark of each group and checks the others.',
+          'A shortcut keeps one bookmark of each group and puts the others in the basket.',
         ],
         fr: [
           'Une copie de chaque groupe reste toujours : impossible de tout supprimer par erreur.',
-          'Un raccourci garde le premier favori de chaque groupe et coche les autres.',
+          'Un raccourci garde un favori de chaque groupe et met les autres au panier.',
         ],
       },
       limits: {
@@ -154,29 +156,29 @@ export const navloom: App = {
     },
     {
       id: 'ghosts',
-      title: { en: 'Ghosts', fr: 'Ghosts' },
+      title: { en: 'Dead links', fr: 'Liens morts' },
       heading: { en: 'Spot dead links', fr: 'Repérer les liens morts' },
       glyph: 'ghost',
       color: '#22c55e',
       screenshot: { en: ghosts, fr: ghostsFr },
       screenshotAlt: {
-        en: 'Ghosts listing dead, to check and redirected bookmarks',
-        fr: 'Ghosts listant les favoris morts, à vérifier et redirigés',
+        en: 'Dead links listing dead, to check and redirected bookmarks',
+        fr: 'Liens morts listant les favoris morts, à vérifier et redirigés',
       },
       summary: {
-        en: 'Ghosts checks whether each bookmark still responds and sorts the problems into dead, to check and redirected.',
-        fr: 'Ghosts vérifie que chaque favori répond encore et classe les problèmes en morts, à vérifier et redirigés.',
+        en: 'Dead links checks whether each bookmark still responds and sorts the problems into dead, to check and redirected.',
+        fr: 'Liens morts vérifie que chaque favori répond encore et classe les problèmes en morts, à vérifier et redirigés.',
       },
       points: {
         en: [
           'Dead: page not found (404/410) or domain gone.',
           'To check: timeout, server error, invalid certificate.',
-          'Double-click a result to open it, then delete the ones you check.',
+          'Open a result to check it, then add it to the basket.',
         ],
         fr: [
           'Morts : page introuvable (404/410) ou domaine disparu.',
           'À vérifier : délai dépassé, erreur serveur, certificat invalide.',
-          'Double-cliquez sur un résultat pour l’ouvrir, puis supprimez ceux que vous cochez.',
+          'Ouvrez un résultat pour le vérifier, puis ajoutez-le au panier.',
         ],
       },
       limits: {
@@ -273,7 +275,7 @@ export const navloom: App = {
     },
   ],
   compatibility: {
-    columns: ['FaviconSync', 'Twins', 'Ghosts', 'Echo', 'Ferry'],
+    columns: ['No icon', 'Duplicates', 'Dead links', 'Echo', 'Ferry'],
     rows: [
       { label: 'Chrome · Beta · Canary', cells: ['yes', 'yes¹', 'yes¹', 'yes', 'yes'] },
       { label: 'Edge · Beta · Dev · Canary', cells: ['yes', 'yes', 'yes', 'yes', 'yes'] },

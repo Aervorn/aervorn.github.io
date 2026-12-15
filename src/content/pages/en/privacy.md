@@ -16,7 +16,7 @@ The site is hosted by [GitHub Pages](https://pages.github.com). Like any web hos
 
 Navloom collects nothing and sends nothing about you. It reads your browsers' bookmarks, icons and a few settings (profile names, sync status) on your Mac, and changes them only when you ask.
 
-The only network requests are made by FaviconSync and Ghosts, straight to the websites of your own bookmarks, to fetch their icons or check that they respond. Nothing goes through a server of mine.
+The only network requests are made by the icon search and the dead-link check, straight to the websites of your own bookmarks, to fetch their icons or check that they respond. Nothing goes through a server of mine.
 
 ## Flux
 
