@@ -8,10 +8,8 @@ import grid from '../assets/apps/flux-grid.jpg';
 import gridFr from '../assets/apps/flux-grid-fr.jpg';
 import similar from '../assets/apps/flux-similar.jpg';
 import similarFr from '../assets/apps/flux-similar-fr.jpg';
-import filters from '../assets/apps/flux-filters.jpg';
-import filtersFr from '../assets/apps/flux-filters-fr.jpg';
-import sync from '../assets/apps/flux-sync.jpg';
-import syncFr from '../assets/apps/flux-sync-fr.jpg';
+import settings from '../assets/apps/flux-settings.jpg';
+import settingsFr from '../assets/apps/flux-settings-fr.jpg';
 import briefing from '../assets/apps/flux-briefing.jpg';
 import briefingFr from '../assets/apps/flux-briefing-fr.jpg';
 import summary from '../assets/apps/flux-summary.jpg';
@@ -235,8 +233,8 @@ export const flux: App = {
       heading: { en: 'Keyword filters', fr: 'Filtres par mot-clé' },
       glyph: 'filter',
       color: '#ef4444',
-      screenshot: { en: filters, fr: filtersFr },
-      screenshotAlt: { en: 'Filter rules in Flux settings', fr: 'Règles de filtrage dans les réglages de Flux' },
+      screenshot: { en: settings, fr: settingsFr },
+      screenshotAlt: { en: 'Flux settings, with filter rules', fr: 'Réglages de Flux, avec les règles de filtrage' },
       summary: {
         en: 'Rules hide articles, or mark them as read, by a keyword in their title; smart folders gather them by keywords. Case and accents are ignored.',
         fr: 'Des règles masquent les articles, ou les marquent comme lus, selon un mot-clé dans leur titre ; les dossiers intelligents les regroupent par mots-clés. La casse et les accents sont ignorés.',
@@ -323,8 +321,8 @@ export const flux: App = {
       heading: { en: 'Sync and backup with iCloud Drive', fr: 'Synchro et sauvegarde avec iCloud Drive' },
       glyph: 'sync',
       color: '#3b82f6',
-      screenshot: { en: sync, fr: syncFr },
-      screenshotAlt: { en: 'Sync settings in Flux', fr: 'Réglages de synchro de Flux' },
+      screenshot: { en: settings, fr: settingsFr },
+      screenshotAlt: { en: 'Flux settings, with iCloud sync', fr: 'Réglages de Flux, avec la synchro iCloud' },
       summary: {
         en: 'Turn on sync on each Mac to keep feeds, folders, names, filter rules, smart folders, read articles, favorites and tags in sync through your own iCloud Drive.',
         fr: 'Activez la synchro sur chaque Mac pour garder flux, dossiers, noms, règles de filtrage, dossiers intelligents, articles lus, favoris et tags synchronisés via votre propre iCloud Drive.',
