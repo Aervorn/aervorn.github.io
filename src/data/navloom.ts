@@ -19,8 +19,8 @@ export const navloom: App = {
   slug: 'navloom',
   name: 'Navloom',
   platform: 'mac',
-  version: '0.2.0',
-  released: '2026-11-13T09:44+01:00',
+  version: '0.3.0',
+  released: '2026-12-15T13:42+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Keep your browser bookmarks and tabs in shape.',
@@ -45,7 +45,7 @@ export const navloom: App = {
   minMacOS: 'macOS 14.6',
   repo: 'https://github.com/Aervorn/MacOS_Navloom',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14.6' },
     { label: { en: 'Tools', fr: 'Outils' }, value: '5' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },

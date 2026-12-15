@@ -14,8 +14,8 @@ export const vestora: App = {
   slug: 'vestora',
   name: 'Vestora',
   platform: 'mac',
-  version: '0.2.0',
-  released: '2026-12-13T20:50+01:00',
+  version: '0.3.0',
+  released: '2026-12-15T13:57+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Track your RSUs and the French tax on selling them.',
@@ -42,7 +42,7 @@ export const vestora: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_Vestora',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'FR' },
     { label: { en: 'Tax rules', fr: 'Fiscalité' }, value: 'France' },
