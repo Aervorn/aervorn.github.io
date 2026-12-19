@@ -15,8 +15,8 @@ export const cairn: App = {
   slug: 'cairn',
   name: 'Cairn',
   platform: 'mac',
-  version: '0.1.0',
-  released: '2026-12-17T22:36+01:00',
+  version: '0.2.0',
+  released: '2026-12-19T20:31+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your links, files and readable copies, kept on your Mac.',
@@ -41,15 +41,15 @@ export const cairn: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Cairn',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.1.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Data', fr: 'Données' }, value: '100 % local' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
     { label: { en: 'License', fr: 'Licence' }, value: 'MIT' },
   ],
   privacy: {
-    en: 'Cairn collects nothing and sends nothing about you: no account, no analytics, no tracking. The only network requests go to the pages you save (title, image, readable version, dead-link checks) and to GitHub to check for a new version. The browser extension only talks to Cairn, on your own Mac.',
-    fr: 'Cairn ne collecte rien et n’envoie rien vous concernant : pas de compte, pas de statistiques d’usage, pas de pistage. Les seules requêtes réseau vont aux pages que vous enregistrez (titre, image, version lisible, vérification des liens morts) et à GitHub pour vérifier s’il existe une nouvelle version. L’extension de navigateur ne communique qu’avec Cairn, sur votre propre Mac.',
+    en: 'Cairn collects nothing and sends nothing about you: no account, no analytics, no tracking. The only network requests go to the pages you save (title, image, readable version, dead-link checks), to the sites you sign in to inside Cairn, and to GitHub to check for a new version. The browser extension only talks to Cairn, on your own Mac.',
+    fr: 'Cairn ne collecte rien et n’envoie rien vous concernant : pas de compte, pas de statistiques d’usage, pas de pistage. Les seules requêtes réseau vont aux pages que vous enregistrez (titre, image, version lisible, vérification des liens morts), aux sites auxquels vous vous connectez dans Cairn, et à GitHub pour vérifier s’il existe une nouvelle version. L’extension de navigateur ne communique qu’avec Cairn, sur votre propre Mac.',
   },
   sections: [
     {
@@ -68,13 +68,13 @@ export const cairn: App = {
         en: [
           'Folders and subfolders with icons, colored tags and a note on each link.',
           'Four layouts (list, cards, mosaic, titles), sorting and multiple selection.',
-          'Import from Raindrop or a browser’s bookmarks, export as HTML or CSV, daily backup to iCloud Drive.',
+          'Import from Raindrop or a browser’s bookmarks, export as HTML or CSV, daily backup to iCloud Drive that you can restore from the app.',
           'Built with Tauri, Rust and React: light or dark, in English and French.',
         ],
         fr: [
           'Dossiers et sous-dossiers avec icône, tags en couleur et une note sur chaque lien.',
           'Quatre affichages (liste, cartes, mosaïque, titres), le tri et la sélection multiple.',
-          'Import depuis Raindrop ou les favoris d’un navigateur, export en HTML ou CSV, sauvegarde quotidienne dans iCloud Drive.',
+          'Import depuis Raindrop ou les favoris d’un navigateur, export en HTML ou CSV, sauvegarde quotidienne dans iCloud Drive, restaurable depuis l’app.',
           'Construite avec Tauri, Rust et React : claire ou sombre, en français et en anglais.',
         ],
       },
@@ -127,16 +127,20 @@ export const cairn: App = {
           'Pages that need JavaScript are loaded in a hidden browser before being archived.',
           'A page without an archive opens live inside Cairn, with a built-in ad blocker.',
           'Export an article as Markdown or PDF, highlights included.',
+          'Signed-in sites: sign in once to a site (Reddit…) inside Cairn to archive its members-only pages; each site keeps its cookies in its own space, and Cairn never sees your password.',
+          'Reddit posts are archived with their text, images and nested comments, without ads or suggestions.',
         ],
         fr: [
           'Les pages qui ont besoin de JavaScript sont chargées dans un navigateur caché avant d’être archivées.',
           'Une page sans archive s’ouvre en direct dans Cairn, avec un bloqueur de publicités intégré.',
           'Export d’un article en Markdown ou en PDF, surlignages compris.',
+          'Sites connectés : connectez-vous une fois à un site (Reddit…) dans Cairn pour archiver ses pages réservées aux membres ; chaque site garde ses cookies dans son propre espace, et Cairn ne voit jamais votre mot de passe.',
+          'Les posts Reddit sont archivés avec leur texte, leurs images et leurs commentaires imbriqués, sans publicités ni suggestions.',
         ],
       },
       limits: {
-        en: ['Pages reserved for subscribers are archived as the site shows them to a visitor.'],
-        fr: ['Les pages réservées aux abonnés sont archivées telles que le site les montre à un visiteur.'],
+        en: ['A site you’re not signed in to is archived as it shows itself to a visitor.'],
+        fr: ['Un site auquel vous n’êtes pas connecté est archivé tel qu’il se montre à un visiteur.'],
       },
     },
     {
