@@ -14,8 +14,8 @@ export const vestora: App = {
   slug: 'vestora',
   name: 'Vestora',
   platform: 'mac',
-  version: '0.3.0',
-  released: '2026-12-15T13:57+01:00',
+  version: '0.3.1',
+  released: '2026-12-28T10:28+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Track your RSUs and the French tax on selling them.',
@@ -42,7 +42,7 @@ export const vestora: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_Vestora',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'FR' },
     { label: { en: 'Tax rules', fr: 'Fiscalité' }, value: 'France' },
@@ -154,10 +154,12 @@ export const vestora: App = {
         en: [
           'Sell the oldest lots first, the highest or lowest value at vesting, or lot by lot, and compare the orders.',
           'The tax shown is the additional tax for the year, taking into account your earlier sales and your household.',
+          'If this year’s household isn’t filled in yet, last year’s is used, and Vestora says so.',
         ],
         fr: [
           'Vendez les lots les plus anciens, ceux de plus forte ou plus faible valeur au vesting, ou lot par lot, et comparez les ordres.',
           'L’impôt affiché est le supplément pour l’année, compte tenu de vos ventes précédentes et de votre foyer.',
+          'Si le foyer de l’année n’est pas encore renseigné, celui de l’année précédente est repris, et Vestora le signale.',
         ],
       },
     },
