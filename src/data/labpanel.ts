@@ -15,8 +15,8 @@ export const labpanel: App = {
   slug: 'labpanel',
   name: 'LabPanel',
   platform: 'mac',
-  version: '0.3.2',
-  released: '2026-12-14T17:34+01:00',
+  version: '0.3.3',
+  released: '2026-12-28T09:47+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your homelab’s web interfaces in one Mac window.',
@@ -44,7 +44,7 @@ export const labpanel: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_LabPanel',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.2' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.3' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'WebKit' },
@@ -192,13 +192,13 @@ export const labpanel: App = {
         en: [
           'Handles Proxmox, DSM’s two-step login and Home Assistant’s Shadow DOM forms.',
           'Logins are only given to pages on the service’s own host; after a failure, nothing is submitted again for two minutes.',
-          'Only real sign-in forms are filled: settings forms and search fields are left alone, and filling stops once you’re signed in.',
+          'Only real sign-in forms are filled: once you’re signed in, a password asked for in a service’s settings is left alone, and so are search fields.',
           'Self-signed certificates (Proxmox, DSM, UniFi) are accepted for that service’s host only.',
         ],
         fr: [
           'Gère Proxmox, la connexion en deux étapes de DSM et les formulaires en Shadow DOM de Home Assistant.',
           'Les identifiants ne sont donnés qu’aux pages du service lui-même ; après un échec, rien n’est renvoyé pendant deux minutes.',
-          'Seuls les vrais formulaires de connexion sont remplis : les formulaires de réglages et les champs de recherche ne sont pas touchés, et le remplissage s’arrête une fois connecté.',
+          'Seuls les vrais formulaires de connexion sont remplis : une fois connecté, un mot de passe demandé dans les réglages d’un service n’est pas touché, les champs de recherche non plus.',
           'Les certificats auto-signés (Proxmox, DSM, UniFi) sont acceptés pour l’hôte du service uniquement.',
         ],
       },
@@ -234,12 +234,12 @@ export const labpanel: App = {
         en: [
           'Official icons from Dashboard Icons (3,000+, with search), any SF Symbol or your own image.',
           'Clear one service’s cookies and data without touching the others.',
-          'Light, dark or automatic appearance, English or French interface applied right away.',
+          'System, light or dark appearance, English or French interface applied right away.',
         ],
         fr: [
           'Icônes officielles de Dashboard Icons (plus de 3 000, avec recherche), n’importe quel SF Symbol ou votre propre image.',
           'Effacez les cookies et données d’un service sans toucher aux autres.',
-          'Apparence claire, sombre ou automatique, interface en français ou en anglais appliquée tout de suite.',
+          'Apparence du système, claire ou sombre, interface en français ou en anglais appliquée tout de suite.',
         ],
       },
     },
