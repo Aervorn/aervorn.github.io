@@ -20,8 +20,8 @@ export const octopus: App = {
   slug: 'octopus',
   name: 'Octopus',
   platform: 'mac',
-  version: '1.6.0',
-  released: '2026-12-14T18:18+01:00',
+  version: '1.6.1',
+  released: '2026-12-28T10:35+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Cleanup, apps, security and system tools for your Mac.',
@@ -49,7 +49,7 @@ export const octopus: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Octopus',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '1.6.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '1.6.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'Mole' },
@@ -129,12 +129,12 @@ export const octopus: App = {
       points: {
         en: [
           'Startup items with their signature: enable, disable or reveal them, several at a time, and mark the ones you have checked as OK; apps that open at login are listed too, with leftovers of deleted apps flagged.',
-          'Homebrew: one-click upgrades, a detailed sheet for each package, formulae and casks, services, cleanup and autoremove; apps that update themselves are flagged and left out of “Update all”.',
+          'Homebrew: one-click upgrades, for everything or for the packages you select, a detailed sheet for each package, formulae and casks, services, cleanup and autoremove; apps that update themselves are flagged and left out of “Update all”.',
           'A Consistency tab finds apps updated outside Homebrew, apps installed by hand that a cask could manage, and duplicate apps.',
         ],
         fr: [
           'Éléments de démarrage avec leur signature : activez, désactivez ou affichez-les, plusieurs à la fois, et marquez OK ceux que vous avez vérifiés ; les apps ouvertes à l’ouverture de session sont aussi listées, avec les restes d’apps supprimées signalés.',
-          'Homebrew : mises à jour en un clic, fiche détaillée de chaque paquet, formules et casks, services, nettoyage et autoremove ; les apps qui se mettent à jour seules sont signalées et laissées de côté par « Tout mettre à jour ».',
+          'Homebrew : mises à jour en un clic, pour tout ou pour les paquets que vous sélectionnez, fiche détaillée de chaque paquet, formules et casks, services, nettoyage et autoremove ; les apps qui se mettent à jour seules sont signalées et laissées de côté par « Tout mettre à jour ».',
           'Un onglet Cohérence repère les apps mises à jour sans Homebrew, les apps installées à la main qu’un cask pourrait gérer, et les apps en double.',
         ],
       },
