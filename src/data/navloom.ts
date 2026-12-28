@@ -19,8 +19,8 @@ export const navloom: App = {
   slug: 'navloom',
   name: 'Navloom',
   platform: 'mac',
-  version: '0.3.0',
-  released: '2026-12-15T13:42+01:00',
+  version: '0.3.1',
+  released: '2026-12-28T21:46+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Keep your browser bookmarks and tabs in shape.',
@@ -35,7 +35,7 @@ export const navloom: App = {
   screenshotAlt: { en: 'Navloom home screen listing its tools', fr: 'Accueil de Navloom avec la liste de ses outils' },
   accent: ['#a78bfa', '#60a5fa'],
   features: [
-    { label: { en: 'No icon', fr: 'Sans icône' }, color: '#fb923c' },
+    { label: { en: 'Missing icons', fr: 'Sans icône' }, color: '#fb923c' },
     { label: { en: 'Duplicates', fr: 'Doublons' }, color: '#60a5fa' },
     { label: { en: 'Dead links', fr: 'Liens morts' }, color: '#4ade80' },
     { label: { en: 'Echo', fr: 'Echo' }, color: '#facc15' },
@@ -45,7 +45,7 @@ export const navloom: App = {
   minMacOS: 'macOS 14.6',
   repo: 'https://github.com/Aervorn/MacOS_Navloom',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14.6' },
     { label: { en: 'Tools', fr: 'Outils' }, value: '5' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -65,19 +65,19 @@ export const navloom: App = {
       screenshot: { en: home, fr: homeFr },
       screenshotAlt: { en: 'Navloom home screen', fr: 'Accueil de Navloom' },
       summary: {
-        en: 'Navloom works on the files of your Chromium browsers, right on your Mac. Pick a browser profile once in the sidebar, then work on its bookmarks in one library: all bookmarks, those to fix, with no icon, duplicates, dead links.',
+        en: 'Navloom works on the files of your Chromium browsers, right on your Mac. Pick a browser profile once in the sidebar, then work on its bookmarks in one library: all bookmarks, those to fix, missing icons, duplicates, dead links.',
         fr: 'Navloom travaille sur les fichiers de vos navigateurs Chromium, directement sur votre Mac. Choisissez un profil de navigateur une fois pour toutes dans la barre latérale, puis travaillez sur ses favoris dans une seule bibliothèque : tous les favoris, à corriger, sans icône, doublons, liens morts.',
       },
       points: {
         en: [
           'Analyses never change anything: you always review before writing.',
-          'Deletions from any view go into a basket you review, then delete in one go.',
+          'Mark bookmarks for deletion from any view, review the list, then delete them in one go.',
           'Every write is preceded by a backup you can restore in one click.',
           'Rebuilt with Tauri, Rust and React: light or dark, in English and French.',
         ],
         fr: [
           'Une analyse ne modifie jamais rien : vous vérifiez toujours avant d’écrire.',
-          'Les suppressions, depuis n’importe quelle vue, passent par un panier que vous vérifiez avant de tout supprimer d’un coup.',
+          'Marquez des favoris à supprimer depuis n’importe quelle vue, vérifiez la liste, puis supprimez tout d’un coup.',
           'Chaque écriture est précédée d’une sauvegarde, restaurable en un clic.',
           'Reconstruite avec Tauri, Rust et React : claire ou sombre, en français et en anglais.',
         ],
@@ -85,13 +85,13 @@ export const navloom: App = {
     },
     {
       id: 'faviconsync',
-      title: { en: 'No icon', fr: 'Sans icône' },
+      title: { en: 'Missing icons', fr: 'Sans icône' },
       heading: { en: 'Bring back missing favicons', fr: 'Récupérer les favicons manquants' },
       glyph: 'star',
       color: '#fb923c',
       screenshot: { en: faviconsync, fr: faviconsyncFr },
       screenshotAlt: {
-        en: 'No icon results sorted into fetched, no favicon and failures',
+        en: 'Missing icons results sorted into fetched, no favicon and failures',
         fr: 'Résultats de « Sans icône » classés en récupérés, sans favicon et échecs',
       },
       summary: {
@@ -130,17 +130,17 @@ export const navloom: App = {
       screenshot: { en: twins, fr: twinsFr },
       screenshotAlt: { en: 'Duplicates grouping bookmarks with the same URL', fr: 'Doublons regroupant les favoris de même adresse' },
       summary: {
-        en: 'Duplicates groups the bookmarks that point to exactly the same URL and deletes the copies you check.',
-        fr: 'Doublons regroupe les favoris qui pointent exactement vers la même adresse et supprime les copies que vous cochez.',
+        en: 'Duplicates groups the bookmarks that point to exactly the same URL and deletes the copies you mark.',
+        fr: 'Doublons regroupe les favoris qui pointent exactement vers la même adresse et supprime les copies que vous marquez.',
       },
       points: {
         en: [
           'One copy of each group always stays: you can’t delete them all by mistake.',
-          'A shortcut keeps one bookmark of each group and puts the others in the basket.',
+          'A shortcut keeps one bookmark of each group and marks the others for deletion.',
         ],
         fr: [
           'Une copie de chaque groupe reste toujours : impossible de tout supprimer par erreur.',
-          'Un raccourci garde un favori de chaque groupe et met les autres au panier.',
+          'Un raccourci garde un favori de chaque groupe et marque les autres à supprimer.',
         ],
       },
       limits: {
@@ -173,12 +173,12 @@ export const navloom: App = {
         en: [
           'Dead: page not found (404/410) or domain gone.',
           'To check: timeout, server error, invalid certificate.',
-          'Open a result to check it, then add it to the basket.',
+          'Open a result to check it, then mark it for deletion.',
         ],
         fr: [
           'Morts : page introuvable (404/410) ou domaine disparu.',
           'À vérifier : délai dépassé, erreur serveur, certificat invalide.',
-          'Ouvrez un résultat pour le vérifier, puis ajoutez-le au panier.',
+          'Ouvrez un résultat pour le vérifier, puis marquez-le à supprimer.',
         ],
       },
       limits: {
@@ -275,7 +275,7 @@ export const navloom: App = {
     },
   ],
   compatibility: {
-    columns: ['No icon', 'Duplicates', 'Dead links', 'Echo', 'Ferry'],
+    columns: ['Missing icons', 'Duplicates', 'Dead links', 'Echo', 'Ferry'],
     rows: [
       { label: 'Chrome · Beta · Canary', cells: ['yes', 'yes¹', 'yes¹', 'yes', 'yes'] },
       { label: 'Edge · Beta · Dev · Canary', cells: ['yes', 'yes', 'yes', 'yes', 'yes'] },
