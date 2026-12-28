@@ -15,8 +15,8 @@ export const labpanel: App = {
   slug: 'labpanel',
   name: 'LabPanel',
   platform: 'mac',
-  version: '0.3.3',
-  released: '2026-12-28T09:47+01:00',
+  version: '0.3.4',
+  released: '2026-12-28T20:50:34Z',
   selfUpdating: true,
   tagline: {
     en: 'Your homelab’s web interfaces in one Mac window.',
@@ -44,7 +44,7 @@ export const labpanel: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_LabPanel',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.3' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.4' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'WebKit' },
@@ -235,11 +235,13 @@ export const labpanel: App = {
           'Official icons from Dashboard Icons (3,000+, with search), any SF Symbol or your own image.',
           'Clear one service’s cookies and data without touching the others.',
           'System, light or dark appearance, English or French interface applied right away.',
+          'The top bar shows the installed version, with a green dot when it’s up to date and a red one when an update is available.',
         ],
         fr: [
           'Icônes officielles de Dashboard Icons (plus de 3 000, avec recherche), n’importe quel SF Symbol ou votre propre image.',
           'Effacez les cookies et données d’un service sans toucher aux autres.',
           'Apparence du système, claire ou sombre, interface en français ou en anglais appliquée tout de suite.',
+          'La barre du haut affiche la version installée, avec une pastille verte si elle est à jour et rouge si une mise à jour est disponible.',
         ],
       },
     },
