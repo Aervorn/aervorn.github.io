@@ -15,8 +15,8 @@ export const nuvora: App = {
   slug: 'nuvora',
   name: 'Nuvora',
   platform: 'mac',
-  version: '0.5.0',
-  released: '2026-12-15T13:54+01:00',
+  version: '0.5.1',
+  released: '2026-12-28T10:00+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Infinite canvases for your ideas, 100% local.',
@@ -43,7 +43,7 @@ export const nuvora: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_Nuvora',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.5.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.5.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Data', fr: 'Données' }, value: '100% local' },
@@ -269,13 +269,13 @@ export const nuvora: App = {
       points: {
         en: [
           '⌘K finds canvases by name and by content, and runs commands.',
-          'Light, dark or automatic mode (with a switch in the header), color themes, and your choice of fonts.',
-          'Interface in English and French.',
+          'A light or dark appearance that can follow macOS (with a switch in the header), color themes, and your choice of fonts.',
+          'Interface and menus in English and French; the System choice follows macOS.',
         ],
         fr: [
           '⌘K trouve les canvas par leur nom et leur contenu, et lance les commandes.',
-          'Mode clair, sombre ou automatique (avec un bouton dans l’en-tête), thèmes de couleur, et le choix des polices.',
-          'Interface en français et en anglais.',
+          'Une apparence claire ou sombre, qui peut suivre macOS (avec un bouton dans l’en-tête), des thèmes de couleur et le choix des polices.',
+          'Interface et menus en français et en anglais ; le choix Système suit macOS.',
         ],
       },
     },
