@@ -21,8 +21,8 @@ export const flux: App = {
   slug: 'flux',
   name: 'Flux',
   platform: 'mac',
-  version: '0.13.0',
-  released: '2026-12-15T14:00+01:00',
+  version: '0.13.1',
+  released: '2026-12-28T08:09+01:00',
   selfUpdating: false,
   tagline: { en: 'A simple, good-looking RSS reader.', fr: 'Un lecteur RSS simple et joli.' },
   description: {
@@ -51,7 +51,7 @@ export const flux: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Flux',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.13.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.13.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'RSS · Atom · JSON' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -161,14 +161,14 @@ export const flux: App = {
         en: [
           'Thumbnails from the feed, the article’s first image or the page preview.',
           'Search the current view in the title, the text or both, and choose 0 to 4 summary lines in the list.',
-          'A light, dark or automatic appearance, seven accent colors (macOS, Aurora, Ocean, Forest, Sunset, Rose, Graphite), and a choice of fonts.',
+          'A light or dark appearance that can follow macOS, seven accent colors (macOS, Aurora, Ocean, Forest, Sunset, Rose, Graphite), and a choice of fonts.',
           'Hide read articles with one button in the toolbar.',
           'Select several articles with ⌘-click or ⇧-click and act on them at once.',
         ],
         fr: [
           'Vignettes tirées du flux, de la première image de l’article ou de l’aperçu de la page.',
           'Recherche dans le titre, le texte ou les deux pour la vue en cours, et de 0 à 4 lignes de résumé dans la liste.',
-          'Une apparence claire, sombre ou automatique, sept couleurs d’accent (macOS, Aurore, Océan, Forêt, Crépuscule, Rose, Graphite) et un choix de polices.',
+          'Une apparence claire ou sombre, qui peut suivre macOS, sept couleurs d’accent (macOS, Aurore, Océan, Forêt, Crépuscule, Rose, Graphite) et un choix de polices.',
           'Masquez les articles lus d’un clic dans la barre d’outils.',
           'Sélectionnez plusieurs articles avec ⌘-clic ou ⇧-clic et agissez sur eux d’un coup.',
         ],
