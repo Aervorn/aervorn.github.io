@@ -15,8 +15,8 @@ export const glypho: App = {
   slug: 'glypho',
   name: 'Glypho',
   platform: 'mac',
-  version: '0.3.0',
-  released: '2026-12-15T14:05+01:00',
+  version: '0.3.1',
+  released: '2026-12-28T09:15+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your icons, tidy, tagged and ready to export.',
@@ -46,7 +46,7 @@ export const glypho: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Glypho',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'SVG · PNG · ICO · ICNS' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -80,8 +80,9 @@ export const glypho: App = {
           'A progress bar with a Cancel button follows every import, so even a folder of 250 icons never looks stuck.',
           'Select icons by dragging a frame on the grid, and edit the author, license, source, date and notes of many icons at once.',
           'Each icon has its own small information file, so two Macs editing different icons never touch the same file: the library can live on iCloud Drive.',
-          'Files added or removed from the Finder are picked up when you come back to Glypho.',
-          'Optimize size: oversized images are shrunk, PNGs recompressed and SVGs cleaned up, and the originals go to the Trash.',
+          'Files added or removed from the Finder, and changes made on another Mac, are picked up when you come back to Glypho.',
+          'If the folder you choose already contains images, Glypho asks before adding them and renaming their files.',
+          'Optimize size: oversized images are shrunk, PNGs recompressed and SVGs cleaned up, and the originals go to the Trash. Animated images are left alone.',
         ],
         fr: [
           'Glissez-déposez des fichiers, ou des dossiers entiers avec leurs sous-dossiers, pour importer SVG, PNG, ICO, ICNS, JPEG, GIF, WebP, BMP et TIFF.',
@@ -89,8 +90,9 @@ export const glypho: App = {
           'Une barre de progression avec un bouton Annuler suit chaque import : même un dossier de 250 icônes ne ressemble jamais à un plantage.',
           'Sélectionnez des icônes en traçant un cadre sur la grille, et modifiez l’auteur, la licence, la source, la date et les notes de plusieurs icônes à la fois.',
           'Chaque icône a son propre petit fichier d’informations : deux Mac qui modifient des icônes différentes ne touchent jamais le même fichier, et la bibliothèque peut vivre sur iCloud Drive.',
-          'Les fichiers ajoutés ou retirés depuis le Finder sont pris en compte quand vous revenez dans Glypho.',
-          'Optimiser la taille : les images trop grandes sont réduites, les PNG recompressés et les SVG nettoyés, et les originaux vont à la Corbeille.',
+          'Les fichiers ajoutés ou retirés depuis le Finder, et les changements faits sur un autre Mac, sont pris en compte quand vous revenez dans Glypho.',
+          'Si le dossier choisi contient déjà des images, Glypho demande avant de les ajouter et de renommer leurs fichiers.',
+          'Optimiser la taille : les images trop grandes sont réduites, les PNG recompressés et les SVG nettoyés, et les originaux vont à la Corbeille. Les images animées ne sont pas touchées.',
         ],
       },
       limits: {
@@ -217,13 +219,13 @@ export const glypho: App = {
           'Export as a pack: an SVG sprite, an Xcode asset catalog or React components.',
           'SVG icons are drawn directly at each size, never scaled up from a small image.',
           'An export never overwrites an existing file: a number is added to the name.',
-          'Copy icons as files, PNG and SVG at once, or copy only the SVG code.',
+          'Copy icons as files named after them, PNG and SVG at once, or copy only the SVG code.',
         ],
         fr: [
           'Exportez en pack : un sprite SVG, un catalogue d’assets Xcode ou des composants React.',
           'Les icônes SVG sont dessinées directement à chaque taille, jamais agrandies depuis une petite image.',
           'Un export n’écrase jamais un fichier existant : un numéro est ajouté au nom.',
-          'Copiez des icônes comme fichiers, en PNG et en SVG à la fois, ou copiez seulement le code SVG.',
+          'Copiez des icônes comme fichiers à leur nom, en PNG et en SVG à la fois, ou copiez seulement le code SVG.',
         ],
       },
       limits: {
@@ -245,12 +247,12 @@ export const glypho: App = {
       },
       points: {
         en: [
-          'Light, dark or automatic appearance, seven color themes and your choice of interface font.',
-          'Interface and menus in English and French.',
+          'A light or dark appearance that can follow macOS, seven color themes and your choice of interface font.',
+          'Interface and menus in English and French; the System choice follows macOS.',
         ],
         fr: [
-          'Apparence claire, sombre ou automatique, sept thèmes de couleur et le choix de la police de l’interface.',
-          'Interface et menus en français et en anglais.',
+          'Une apparence claire ou sombre, qui peut suivre macOS, sept thèmes de couleur et le choix de la police de l’interface.',
+          'Interface et menus en français et en anglais ; le choix Système suit macOS.',
         ],
       },
     },
