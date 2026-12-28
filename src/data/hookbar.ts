@@ -9,8 +9,8 @@ export const hookbar: App = {
   slug: 'hookbar',
   name: 'HookBar',
   platform: 'mac',
-  version: '0.2.1',
-  released: '2026-11-27T11:44+01:00',
+  version: '0.2.2',
+  released: '2026-12-28T21:38+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your Discord notifications in the Mac menu bar.',
@@ -37,7 +37,7 @@ export const hookbar: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_HookBar',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.2.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.2.2' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Source', fr: 'Source' }, value: 'Discord bot' },
@@ -132,15 +132,17 @@ export const hookbar: App = {
       glyph: 'sync',
       color: '#f59e0b',
       summary: {
-        en: 'A real-time connection to Discord, with automatic reconnection after a network loss or when the Mac wakes up. A network loss shows up right away, with a slashed bell, and messages posted in the meantime are fetched as soon as it’s back.',
-        fr: 'Une connexion en temps réel à Discord, avec reconnexion automatique après une coupure réseau ou au réveil du Mac. Une perte de réseau est signalée aussitôt par une cloche barrée, et les messages postés entre-temps sont récupérés dès son retour.',
+        en: 'A real-time connection to Discord, with automatic reconnection after a network loss or when the Mac wakes up. A network loss shows up right away, with a slashed bell, and all the messages posted in the meantime are fetched as soon as it’s back.',
+        fr: 'Une connexion en temps réel à Discord, avec reconnexion automatique après une coupure réseau ou au réveil du Mac. Une perte de réseau est signalée aussitôt par une cloche barrée, et tous les messages postés entre-temps sont récupérés dès son retour.',
       },
       points: {
         en: [
+          'Catch-up has no message limit, even after days offline, and tries again by itself if it fails.',
           'Optional macOS banner per channel, and a single summary banner after a long disconnection.',
           'New channels on your server are followed automatically (can be turned off).',
         ],
         fr: [
+          'Un rattrapage sans limite de nombre, même après plusieurs jours de coupure, et relancé tout seul en cas d’échec.',
           'Bannière macOS facultative par salon, et une seule bannière récapitulative après une longue coupure.',
           'Les nouveaux salons de votre serveur sont suivis automatiquement (désactivable).',
         ],
