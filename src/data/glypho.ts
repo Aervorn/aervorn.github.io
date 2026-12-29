@@ -15,8 +15,8 @@ export const glypho: App = {
   slug: 'glypho',
   name: 'Glypho',
   platform: 'mac',
-  version: '0.3.1',
-  released: '2026-12-28T09:15+01:00',
+  version: '0.4.1',
+  released: '2026-12-29T16:22+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your icons, tidy, tagged and ready to export.',
@@ -46,7 +46,7 @@ export const glypho: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Glypho',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.4.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'SVG · PNG · ICO · ICNS' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -189,13 +189,13 @@ export const glypho: App = {
       },
       points: {
         en: [
-          'macOSicons needs a free personal key, which you enter yourself.',
+          'macOSicons needs a free personal key, which you enter yourself and can change or delete at any time.',
           'Iconify icons are imported as SVG, in the color you choose.',
           'Download the favicons of one or several websites: type the sites, Glypho finds each one’s icon.',
           'You can also import from a web address, or paste files, an image, SVG code or a link.',
         ],
         fr: [
-          'macOSicons demande une clé personnelle gratuite, que vous saisissez vous-même.',
+          'macOSicons demande une clé personnelle gratuite, que vous saisissez vous-même et pouvez changer ou supprimer à tout moment.',
           'Les icônes d’Iconify sont importées en SVG, dans la couleur de votre choix.',
           'Téléchargez les favicons d’un ou plusieurs sites : saisissez les sites, Glypho trouve l’icône de chacun.',
           'Vous pouvez aussi importer depuis une adresse web, ou coller des fichiers, une image, du code SVG ou un lien.',
