@@ -15,8 +15,8 @@ export const cairn: App = {
   slug: 'cairn',
   name: 'Cairn',
   platform: 'mac',
-  version: '0.2.0',
-  released: '2026-12-19T20:31+01:00',
+  version: '0.2.1',
+  released: '2026-12-29T17:22+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Your links, files and readable copies, kept on your Mac.',
@@ -41,7 +41,7 @@ export const cairn: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Cairn',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.2.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.2.1' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Data', fr: 'Données' }, value: '100 % local' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -97,12 +97,14 @@ export const cairn: App = {
           'A browser extension for Chrome, Opera, Vivaldi, Brave, Edge and Arc, and a “+ Cairn” bookmark that works everywhere, Safari included.',
           'With yt-dlp installed, download YouTube, Vimeo or Dailymotion videos in the quality you choose.',
           'A link already saved is pointed out instead of being added twice.',
+          'Addresses on your own network work too, like http://nas:5000.',
         ],
         fr: [
           'Capture rapide : un raccourci global enregistre l’adresse copiée, depuis n’importe quelle app.',
           'Une extension pour Chrome, Opera, Vivaldi, Brave, Edge et Arc, et un favori « + Cairn » qui fonctionne partout, Safari compris.',
           'Avec yt-dlp installé, téléchargement des vidéos YouTube, Vimeo ou Dailymotion dans la qualité de votre choix.',
           'Un lien déjà enregistré est signalé au lieu d’être ajouté deux fois.',
+          'Les adresses de votre réseau local fonctionnent aussi, comme http://nas:5000.',
         ],
       },
       limits: {
