@@ -64,7 +64,7 @@ Il contacte les hébergeurs Git des dépôts surveillés pour détecter les chan
 
 ## Téléchargements et mises à jour
 
-Les applis se téléchargent depuis GitHub. GitHub peut enregistrer le téléchargement comme toute autre requête. Flux, Vestora, Octopus et LabPanel consultent leur dépôt GitHub une fois par jour pour savoir si une nouvelle version existe, Nuvora à chaque lancement, et Glypho à chaque lancement puis toutes les 24 heures ; c'est désactivable dans leurs réglages.
+Les applis se téléchargent depuis GitHub. GitHub peut enregistrer le téléchargement comme toute autre requête. Vestora, Octopus et LabPanel consultent leur dépôt GitHub une fois par jour pour savoir si une nouvelle version existe, Nuvora à chaque lancement, Flux et Glypho à chaque lancement puis toutes les 24 heures ; c'est désactivable dans leurs réglages.
 
 ## Contact
 
