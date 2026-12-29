@@ -16,7 +16,7 @@ Le site est hébergé par [GitHub Pages](https://pages.github.com). Comme tout h
 
 Navloom ne collecte rien et n'envoie rien vous concernant. Il lit les favoris, les icônes et quelques réglages de vos navigateurs (noms des profils, état de la synchro) sur votre Mac, et ne les modifie que lorsque vous le demandez.
 
-Les seules requêtes réseau sont faites par la recherche d'icônes et la vérification des liens, directement vers les sites de vos propres favoris, pour récupérer leurs icônes ou vérifier qu'ils répondent. Rien ne passe par un serveur à moi.
+Les seules requêtes réseau sont faites par la recherche d'icônes et la vérification des liens, directement vers les sites de vos propres favoris, pour récupérer leurs icônes ou vérifier qu'ils répondent. Pendant cette vérification, GitHub est aussi contacté pour savoir si votre connexion marche. Rien ne passe par un serveur à moi.
 
 ## Flux
 
@@ -64,7 +64,7 @@ Il contacte les hébergeurs Git des dépôts surveillés pour détecter les chan
 
 ## Téléchargements et mises à jour
 
-Les applis se téléchargent depuis GitHub. GitHub peut enregistrer le téléchargement comme toute autre requête. Vestora, Octopus et LabPanel consultent leur dépôt GitHub une fois par jour pour savoir si une nouvelle version existe, Nuvora à chaque lancement, Flux et Glypho à chaque lancement puis toutes les 24 heures ; c'est désactivable dans leurs réglages.
+Les applis se téléchargent depuis GitHub. GitHub peut enregistrer le téléchargement comme toute autre requête. Vestora, Octopus et LabPanel consultent leur dépôt GitHub une fois par jour pour savoir si une nouvelle version existe, Nuvora à chaque lancement, Flux, Glypho et Navloom à chaque lancement puis toutes les 24 heures ; c'est désactivable dans leurs réglages.
 
 ## Contact
 

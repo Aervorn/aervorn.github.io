@@ -16,7 +16,7 @@ The site is hosted by [GitHub Pages](https://pages.github.com). Like any web hos
 
 Navloom collects nothing and sends nothing about you. It reads your browsers' bookmarks, icons and a few settings (profile names, sync status) on your Mac, and changes them only when you ask.
 
-The only network requests are made by the icon search and the dead-link check, straight to the websites of your own bookmarks, to fetch their icons or check that they respond. Nothing goes through a server of mine.
+The only network requests are made by the icon search and the dead-link check, straight to the websites of your own bookmarks, to fetch their icons or check that they respond. During that check, GitHub is also contacted to tell whether your connection works. Nothing goes through a server of mine.
 
 ## Flux
 
@@ -64,7 +64,7 @@ It contacts the Git hosts of the repositories you watch to check for changes. If
 
 ## Downloads and updates
 
-The apps are downloaded from GitHub. GitHub may record the download like any other request. Vestora, Octopus and LabPanel check their GitHub repository once a day for a new version, Nuvora each time it starts, and Flux and Glypho each time they start, then every 24 hours; this can be turned off in their settings.
+The apps are downloaded from GitHub. GitHub may record the download like any other request. Vestora, Octopus and LabPanel check their GitHub repository once a day for a new version, Nuvora each time it starts, and Flux, Glypho and Navloom each time they start, then every 24 hours; this can be turned off in their settings.
 
 ## Contact
 

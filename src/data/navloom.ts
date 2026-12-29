@@ -19,8 +19,8 @@ export const navloom: App = {
   slug: 'navloom',
   name: 'Navloom',
   platform: 'mac',
-  version: '0.3.1',
-  released: '2026-12-28T21:46+01:00',
+  version: '0.3.2',
+  released: '2026-12-29T22:00+01:00',
   selfUpdating: true,
   tagline: {
     en: 'Keep your browser bookmarks and tabs in shape.',
@@ -45,15 +45,15 @@ export const navloom: App = {
   minMacOS: 'macOS 14.6',
   repo: 'https://github.com/Aervorn/MacOS_Navloom',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.1' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.2' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14.6' },
     { label: { en: 'Tools', fr: 'Outils' }, value: '5' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
     { label: { en: 'License', fr: 'Licence' }, value: 'MIT' },
   ],
   privacy: {
-    en: 'Navloom collects nothing and sends nothing about you. The only network requests are those of the icon search and the dead-link check, sent straight to the websites of your own bookmarks, and the daily update check, which only downloads the list of versions from GitHub.',
-    fr: 'Navloom ne collecte rien et n’envoie rien vous concernant. Les seules requêtes réseau sont celles de la recherche d’icônes et de la vérification des liens, envoyées directement aux sites de vos propres favoris, et la recherche quotidienne de mises à jour, qui télécharge seulement la liste des versions depuis GitHub.',
+    en: 'Navloom collects nothing and sends nothing about you. The only network requests are those of the icon search and the dead-link check, sent straight to the websites of your own bookmarks (GitHub is also contacted to tell whether your connection works), and the update check, each time it opens then every 24 hours, which only downloads the details of the latest version from GitHub.',
+    fr: 'Navloom ne collecte rien et n’envoie rien vous concernant. Les seules requêtes réseau sont celles de la recherche d’icônes et de la vérification des liens, envoyées directement aux sites de vos propres favoris (GitHub est aussi contacté pour savoir si votre connexion marche), et la recherche de mises à jour, à chaque lancement puis toutes les 24 heures, qui télécharge seulement les informations de la dernière version depuis GitHub.',
   },
   sections: [
     {
@@ -173,11 +173,13 @@ export const navloom: App = {
         en: [
           'Dead: page not found (404/410) or domain gone.',
           'To check: timeout, server error, invalid certificate.',
+          'Without an Internet connection, Navloom says so instead of reporting dead links.',
           'Open a result to check it, then mark it for deletion.',
         ],
         fr: [
           'Morts : page introuvable (404/410) ou domaine disparu.',
           'À vérifier : délai dépassé, erreur serveur, certificat invalide.',
+          'Sans connexion à Internet, Navloom le dit au lieu d’annoncer des liens morts.',
           'Ouvrez un résultat pour le vérifier, puis marquez-le à supprimer.',
         ],
       },
