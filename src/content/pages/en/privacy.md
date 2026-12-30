@@ -1,7 +1,7 @@
 ---
 title: Privacy
 description: What this website and the Aervorn apps collect about you. In short, nothing.
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 The short version: **neither this website nor my apps collect anything about you.** No account, no analytics, no advertising, no tracking cookies.
@@ -64,7 +64,7 @@ It contacts the Git hosts of the repositories you watch to check for changes. If
 
 ## Downloads and updates
 
-The apps are downloaded from GitHub. GitHub may record the download like any other request. Octopus and LabPanel check their GitHub repository once a day for a new version, and Flux, Glypho, Navloom, Nuvora and Vestora each time they start, then every 24 hours; this can be turned off in their settings.
+The apps are downloaded from GitHub. GitHub may record the download like any other request. Octopus checks its GitHub repository once a day for a new version, and Flux, Glypho, LabPanel, Navloom, Nuvora and Vestora each time they start, then every 24 hours; this can be turned off in their settings.
 
 ## Contact
 

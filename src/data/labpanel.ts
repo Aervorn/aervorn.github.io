@@ -15,8 +15,8 @@ export const labpanel: App = {
   slug: 'labpanel',
   name: 'LabPanel',
   platform: 'mac',
-  version: '0.3.4',
-  released: '2026-12-28T20:50:34Z',
+  version: '0.3.5',
+  released: '2026-12-30T18:06:14Z',
   selfUpdating: true,
   tagline: {
     en: 'Your homelab’s web interfaces in one Mac window.',
@@ -44,7 +44,7 @@ export const labpanel: App = {
   minMacOS: 'macOS 26',
   repo: 'https://github.com/Aervorn/MacOS_LabPanel',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.3.4' },
+    { label: { en: 'Version', fr: 'Version' }, value: '0.3.5' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 26' },
     { label: { en: 'Interface', fr: 'Interface' }, value: 'EN · FR' },
     { label: { en: 'Engine', fr: 'Moteur' }, value: 'WebKit' },
@@ -191,15 +191,15 @@ export const labpanel: App = {
       points: {
         en: [
           'Handles Proxmox, DSM’s two-step login and Home Assistant’s Shadow DOM forms.',
-          'Logins are only given to pages on the service’s own host; after a failure, nothing is submitted again for two minutes.',
+          'Logins are only given to the service’s exact address (protocol, host and port), so two services on the same machine never get each other’s; after a failure, nothing is submitted again for two minutes.',
           'Only real sign-in forms are filled: once you’re signed in, a password asked for in a service’s settings is left alone, and so are search fields.',
-          'Self-signed certificates (Proxmox, DSM, UniFi) are accepted for that service’s host only.',
+          'Self-signed certificates (Proxmox, DSM, UniFi) are accepted for that service’s host only and remembered: if one changes, LabPanel shows both fingerprints and asks you first.',
         ],
         fr: [
           'Gère Proxmox, la connexion en deux étapes de DSM et les formulaires en Shadow DOM de Home Assistant.',
-          'Les identifiants ne sont donnés qu’aux pages du service lui-même ; après un échec, rien n’est renvoyé pendant deux minutes.',
+          'Les identifiants ne sont donnés qu’à l’adresse exacte du service (protocole, hôte et port) : deux services d’une même machine ne reçoivent jamais ceux de l’autre. Après un échec, rien n’est renvoyé pendant deux minutes.',
           'Seuls les vrais formulaires de connexion sont remplis : une fois connecté, un mot de passe demandé dans les réglages d’un service n’est pas touché, les champs de recherche non plus.',
-          'Les certificats auto-signés (Proxmox, DSM, UniFi) sont acceptés pour l’hôte du service uniquement.',
+          'Les certificats auto-signés (Proxmox, DSM, UniFi) sont acceptés pour l’hôte du service uniquement, et retenus : si l’un d’eux change, LabPanel montre les deux empreintes et vous demande votre accord.',
         ],
       },
     },
