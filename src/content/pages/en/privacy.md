@@ -64,7 +64,7 @@ It contacts the Git hosts of the repositories you watch to check for changes. If
 
 ## Downloads and updates
 
-The apps are downloaded from GitHub. GitHub may record the download like any other request. Vestora, Octopus and LabPanel check their GitHub repository once a day for a new version, and Flux, Glypho, Navloom and Nuvora each time they start, then every 24 hours; this can be turned off in their settings.
+The apps are downloaded from GitHub. GitHub may record the download like any other request. Octopus and LabPanel check their GitHub repository once a day for a new version, and Flux, Glypho, Navloom, Nuvora and Vestora each time they start, then every 24 hours; this can be turned off in their settings.
 
 ## Contact
 
