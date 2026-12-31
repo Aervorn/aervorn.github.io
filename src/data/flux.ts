@@ -21,8 +21,8 @@ export const flux: App = {
   slug: 'flux',
   name: 'Flux',
   platform: 'mac',
-  version: '0.14.0',
-  released: '2026-12-29T18:57+01:00',
+  version: '1.0.0',
+  released: '2026-12-31T21:37+01:00',
   selfUpdating: true,
   tagline: { en: 'A simple, good-looking RSS reader.', fr: 'Un lecteur RSS simple et joli.' },
   description: {
@@ -51,7 +51,7 @@ export const flux: App = {
   minMacOS: 'macOS 14',
   repo: 'https://github.com/Aervorn/MacOS_Flux',
   facts: [
-    { label: { en: 'Version', fr: 'Version' }, value: '0.14.0' },
+    { label: { en: 'Version', fr: 'Version' }, value: '1.0.0' },
     { label: { en: 'Requires', fr: 'Requiert' }, value: 'macOS 14' },
     { label: { en: 'Formats', fr: 'Formats' }, value: 'RSS · Atom · JSON' },
     { label: { en: 'Languages', fr: 'Langues' }, value: 'EN · FR' },
@@ -102,17 +102,19 @@ export const flux: App = {
       screenshot: { en: briefing, fr: briefingFr },
       screenshotAlt: { en: 'Flux home with today’s briefing', fr: 'Accueil de Flux avec le point du jour' },
       summary: {
-        en: 'Flux opens on a briefing: today’s figures, the stories covered by several of your sources, your smart folders and the unread articles of the last 24 hours.',
-        fr: 'Flux s’ouvre sur un point du jour : les chiffres du jour, les sujets repris par plusieurs de vos sources, vos dossiers intelligents et les non-lus des dernières 24 heures.',
+        en: 'Flux opens on a briefing: today’s figures, the stories covered by several of your sources, the unread articles of the last 24 hours and your smart folders.',
+        fr: 'Flux s’ouvre sur un point du jour : les chiffres du jour, les sujets repris par plusieurs de vos sources, les non-lus des dernières 24 heures et vos dossiers intelligents.',
       },
       points: {
         en: [
+          'The page picks the number of articles and their size to fill the window without scrolling.',
           'Notifications of new articles, from all feeds or only the folders, feeds, smart folders and keywords you choose.',
           'Refreshing happens in the background; an option keeps Flux in the menu bar when its window is closed, and another launches Flux at login.',
           'Clicking a notification opens the article.',
           'Click the menu bar icon to see the latest unread articles and open one, or right-click one to mark it as read; double-click the icon to open Flux.',
         ],
         fr: [
+          'La page choisit le nombre d’articles et leur taille pour remplir la fenêtre sans défiler.',
           'Des notifications des nouveaux articles, de tous les flux ou seulement des dossiers, flux, dossiers intelligents et mots-clés choisis.',
           'L’actualisation se fait en arrière-plan ; une option garde Flux dans la barre des menus quand sa fenêtre est fermée, et une autre lance Flux à l’ouverture de session.',
           'Un clic sur une notification ouvre l’article.',
@@ -190,11 +192,13 @@ export const flux: App = {
         en: [
           'Clean layout, light or dark, adjustable text size and width.',
           'One button switches between the feed version and the full article.',
+          'Hover a link to see where it leads before you click.',
           'Print an article or save it straight to a PDF file from the toolbar.',
         ],
         fr: [
           'Mise en page soignée, claire ou sombre, taille et largeur du texte réglables.',
           'Un bouton bascule entre la version du flux et l’article complet.',
+          'Survolez un lien pour voir où il mène avant de cliquer.',
           'Imprimez un article ou enregistrez-le directement en PDF depuis la barre d’outils.',
         ],
       },
@@ -234,7 +238,7 @@ export const flux: App = {
       glyph: 'filter',
       color: '#ef4444',
       screenshot: { en: settings, fr: settingsFr },
-      screenshotAlt: { en: 'Flux settings, with filter rules', fr: 'Réglages de Flux, avec les règles de filtrage' },
+      screenshotAlt: { en: 'Flux settings, in sections to unfold', fr: 'Réglages de Flux, en sections à déplier' },
       summary: {
         en: 'Rules hide articles, or mark them as read, by a keyword in their title; smart folders gather them by keywords. Case and accents are ignored.',
         fr: 'Des règles masquent les articles, ou les marquent comme lus, selon un mot-clé dans leur titre ; les dossiers intelligents les regroupent par mots-clés. La casse et les accents sont ignorés.',
@@ -322,7 +326,7 @@ export const flux: App = {
       glyph: 'sync',
       color: '#3b82f6',
       screenshot: { en: settings, fr: settingsFr },
-      screenshotAlt: { en: 'Flux settings, with iCloud sync', fr: 'Réglages de Flux, avec la synchro iCloud' },
+      screenshotAlt: { en: 'Flux settings, in sections to unfold', fr: 'Réglages de Flux, en sections à déplier' },
       summary: {
         en: 'Turn on sync on each Mac to keep feeds, folders, names, filter rules, smart folders, read articles, favorites and tags in sync through your own iCloud Drive.',
         fr: 'Activez la synchro sur chaque Mac pour garder flux, dossiers, noms, règles de filtrage, dossiers intelligents, articles lus, favoris et tags synchronisés via votre propre iCloud Drive.',
